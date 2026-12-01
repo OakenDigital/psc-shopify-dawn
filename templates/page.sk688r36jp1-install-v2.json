@@ -125,18 +125,18 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "{{ page.metafields.custom.instructions_step_2.value }}",
-            "body": "<p><strong>Remove and discard:</strong></p><ul><li>All factory belts</li><li>Factory accessory brackets</li><li>Factory accessories</li><li>OEM water pump and housing&nbsp;<br/></li></ul><p><strong>Remove and retain for installation:</strong></p><ul><li>Alternator</li><li>A/C compressor</li><li>If your A/C uses a stretch belt, OEMs recommend replacing it.<br/><br/><br/><br/><br/></li></ul>",
+            "label": "{{ page.metafields.custom.instructions_step_2.value }}Disconnect the battery",
+            "body": "<p>Remove the air box and intake tube so you have room to work.<br/></p>",
             "image_1": "shopify://shop_images/step2.jpg"
           }
         },
         "step_mPKCht": {
           "type": "step",
           "settings": {
-            "image_position": "split",
+            "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Remove Factory Lines",
-            "body": "<p>Loosen and remove both factory steering lines.&nbsp;</p><p><br/>Drain fluid into a pan and set lines aside.</p>",
+            "label": "Remove the grille",
+            "body": "<p><strong>NOTE:</strong> Depending on your bumper/winch setup, you may need to remove the bumper or loosen the winch and tilt it forward to get the grille out.<br/></p>",
             "image_1": "shopify://shop_images/step3.jpg",
             "image_2": "shopify://shop_images/step3a.jpg"
           }
@@ -146,8 +146,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Pull the Pitman Arm",
-            "body": "<p>Remove the nut and washer, then use a pitman arm puller to remove the arm completely.</p><p><br/><strong>Tip: </strong>Before you pull the old steering gear, take note of the angle the pitman arm is pointing. That way, when you drop the new steering gear in, everything lines up exactly like the original.<br/></p>",
+            "label": "Lock the steering wheel",
+            "body": "<p>Center the wheel and hold it in place so it can’t turn. A ratchet strap around the spokes works well.<br/></p><p><strong>NOTE:</strong> This helps protect the clock spring and steering angle sensor from damage while the steering gear is disconnected.<br/></p>",
             "image_1": "shopify://shop_images/step4.jpg"
           }
         },
@@ -156,8 +156,8 @@
           "settings": {
             "image_position": "split",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Remove Steering Gear",
-            "body": "<p>Take out the (3) bolts that go through the frame and hold the steering gear in place.</p><p><br/>It helps to have someone underneath supporting the gear while you back the bolts out.</p><p><br/>Once it’s free, <strong>pull the gear out through the bottom</strong>.<br/></p>",
+            "label": "Remove the serpentine belt",
+            "body": "<p>Put a 1/2” breaker bar into the square hole on the belt tensioner. Rotate it clockwise to unload the belt. Slip the belt off and toss it — you’ll install the new one later.<br/></p>",
             "image_1": "shopify://shop_images/step5.jpg"
           }
         },
@@ -166,8 +166,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Prep for Install",
-            "body": "<p>Remove the (2) cylinder assist port caps from the steering gear.&nbsp;</p><p><br/>Clean and inspect all mounting and sealing surfaces before installation.</p><p><br/>Install the new O-rings supplied with the steering gear onto the factory power steering line fittings.<br/></p>",
+            "label": "6. Move the alternator aside",
+            "body": "<p>Remove the four alternator bracket bolts. Set the alternator up on the passenger side valve cover so it’s out of the way.<br/></p>",
             "image_1": "shopify://shop_images/step6.jpg"
           }
         },
@@ -176,8 +176,8 @@
           "settings": {
             "image_position": "split",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Install New Gear",
-            "body": "<p>Use the (3) factory bolts. Torque to 115 ft-lbs.</p>",
+            "label": "Remove the coolant reservoir",
+            "body": "<p>Position a drain pan or bucket beneath the coolant reservoir area to catch any coolant that may spill. Then disconnect the return line from the OE coolant reservoir to the radiator and lift the tank out. This opens up the front of the engine bay for hose routing.<br/></p>",
             "image_1": "shopify://shop_images/step7.jpg"
           }
         },
@@ -186,8 +186,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Install Pitman Arm",
-            "body": "<p>Factory arm goes back on with lock-nut and washer. Torque to 180 ft-lbs.<br/></p>",
+            "label": "Free the OE high pressure line from the frame",
+            "body": "<p>Looking down in the opening you just made, find the OE pump to gear high pressure hardline. It’s held to the front crossmember (under/behind the radiator) with two bolts. Remove those.<br/></p>",
             "image_1": "shopify://shop_images/step8.jpg"
           }
         },
@@ -196,8 +196,8 @@
           "settings": {
             "image_position": "left",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Reconnect Factory Lines",
-            "body": "<p>Install in the same ports and tighten.</p>",
+            "label": "Disconnect the hoses at the steering gear",
+            "body": "<p>The steering gear is located inside the driver-side frame rail near the tire. Position a drain pan or bucket underneath the gear before disconnecting any hoses. To help keep your driveway or shop floor clean, allow the power steering fluid to drain into the pan as you loosen the fittings.</p><p>Remove the pressure and return hoses from the steering gear and allow any remaining fluid to drain into the pan. Remove the protective caps from the PSC steering gear and install them on the OE steering gear to help prevent spills and contamination during removal and storage.<br/></p><p>NOTE: You’ll find the steering gear inside the frame by the driver-side tire. Even with the system drained, some fluid will remain in the hoses and gear, so keep the drain pan in place while disconnecting the lines.<br/><br/><br/></p>",
             "image_1": "shopify://shop_images/step9.jpg"
           }
         },
@@ -206,8 +206,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Reattach Steering Shaft",
-            "body": "<p>Slide the coupler fully onto the gear and secure with the factory bolt.<br/></p>",
+            "label": "Unbolt the OE pump",
+            "body": "<p>The pump is on the passenger side of the engine, outside of the tensioner. Remove the pump mounting bolts and unplug the electrical connector on the pump mount. The pump will hang by the reservoir hose and the HP line.</p>",
             "image_1": "shopify://shop_images/step10.jpg"
           }
         },
@@ -216,8 +216,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Drill Stabilizer Mount",
-            "body": "<p>Use a 5/8” bit to enlarge the factory hole for the supplied hardware.<br/><br/><br/><br/></p>",
+            "label": "Pull the pump and HP line together",
+            "body": "<p>Bring the pump up through the engine bay. Remove the reservoir to pump hose and keep that loose hose up high (cap or tie it near the radiator cap) to minimize mess. With the HP line still on the pump, snake the pump and line out together. Cap the open ports to control drips.</p>",
             "image_1": "shopify://shop_images/step11.jpg"
           }
         },
@@ -226,8 +226,8 @@
           "settings": {
             "image_position": "left",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Assemble Cylinder Kit",
-            "body": "<ul><li>Thread heim joints and lock nuts.&nbsp;</li><li>Stationary side mounts to axle with spacers.<br/></li></ul>",
+            "label": "Cut and remove the OE return line (gear side)",
+            "body": "<p>There’s a metal return line from the steering gear to the reservoir. On the driver side, cut it just above the bend where it dives under the frame. Pull the gear side piece up and out of the bay. Have a drip pan underneath.<br/></p>",
             "image_1": "shopify://shop_images/step12.jpg"
           }
         },
@@ -236,8 +236,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Install Tie-Rod Bracket",
-            "body": "<p>Using the two factory bolts, install the tie‑rod mount bracket as shown above.<br/>Install the bolts from the bottom up and secure them with the factory nuts.</p><p><br/>The shaft side of the Cylinder Assist will mount to this bracket using the supplied hardware.</p><p><strong>Torque specs:</strong></p><ul><li>Tie‑rod link bolts: 50 ft‑lbs</li><li>Cylinder mount bolt: 70 ft‑lbs<br/></li></ul><p><br/></p>",
+            "label": "Remove the OE return line (reservoir side) and reservoir bracket",
+            "body": "<p>Rags and/or a drip pan are recommended here to catch any remaining fluid. Unfasten the remaining metal return line from the reservoir and remove it down through the bottom of the vehicle. Remove the bolt securing the OE reservoir bracket to the passenger side of the radiator support. Cut the zip tie near the radiator cap and remove the reservoir and hose assembly together.<br/><br/>This keeps the warning right up front, where installers will see it before pulling the line loose.<br/></p>",
             "image_1": "shopify://shop_images/step13.jpg"
           }
         },
@@ -246,8 +246,8 @@
           "settings": {
             "image_position": "split",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Connect High-Pressure Lines",
-            "body": "<p>Use the HA-H2062-P hose, the longer hose in this kit, on the top port of the gear.</p><p><br/>Angle lines forward for clearance.<br/></p>",
+            "label": "Disconnect steering linkage at the pitman",
+            "body": "<p>Separate the drag link’s tie rod end from the pitman arm. Unbolt the track bar at the frame and swing it down out of the way.<br/><br/></p>",
             "image_1": "shopify://shop_images/step14.jpg"
           }
         },
@@ -256,8 +256,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Connect Cylinder Lines",
-            "body": "<p>Longer hose to passenger side, shorter to driver side.&nbsp;</p><p><br/>Angle fittings inward.</p>",
+            "label": "Disconnect the steering shaft from the gear",
+            "body": "<p>Remove the pinch bolt. Use a small pry bar to gently slide the shaft off the gear input.</p>",
             "image_1": "shopify://shop_images/step15.jpg"
           }
         },
