@@ -266,8 +266,8 @@
           "settings": {
             "image_position": "left",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Secure Hoses",
-            "body": "<p>Drill (2) ¼” holes in cross member for “P” clamps. Zip-tie lines together toward cylinder.</p>",
+            "label": "Remove the OE steering gear (two person job)",
+            "body": "<p>From the fender well, remove the four gear bolts (save two to reuse). Have a helper support the gear from above as you remove the last bolts. Lift the gear up and out from the top.<br/></p><p><strong>NOTE: </strong>The OE gear is heavy. Get help — your back will thank you.<br/></p>",
             "image_1": "shopify://shop_images/step16.jpg"
           }
         },
@@ -276,8 +276,8 @@
           "settings": {
             "image_position": "right",
             "header": "",
-            "label": "Check Movement",
-            "body": "<p>With vehicle lifted, cycle steering lock-to-lock. Confirm smooth travel and no binding</p>",
+            "label": "Prep and mount the Big Bore XD gear",
+            "body": "<ul><li>Apply hydraulic thread sealant and install the SF11 return port adapter into the new gear.</li></ul><p>• &nbsp;Lower the gear into place from the top.</p><ul><li>Start all four gear bolts. Use the two PSC supplied M12 1.5 x 100 mm bolts where specified in the kit and reuse two OE bolts for the remaining holes.</li><li>Snug them evenly and torque to factory spec from the Jeep manual.&nbsp;</li></ul><p>Torque the steering gear mounting bolts in a cross-pattern to 70 ft-lb.<br/><br/><br/><br/></p>",
             "image_1": "shopify://shop_images/step17.jpg"
           }
         },
@@ -286,8 +286,8 @@
           "settings": {
             "image_position": "split",
             "header": "STEP",
-            "label": "Bleed the System",
-            "body": "<p>The final step is bleeding your steering system. Follow the bleeding procedure on the next two pages.</p><p><strong>IMPORTANT:&nbsp;</strong></p><p>Don’t rush this step. Bleeding the system is one of the most important parts of the installation. Take your time and follow the procedure as closely as possible to remove all air from the system and ensure proper steering performance.</p>",
+            "label": "Install the pitman arm",
+            "body": "<p>Seat it on the sector shaft and torque the nut to <strong>220–240 ft-lbs</strong> with your 46 mm socket.</p>",
             "image_1": "shopify://shop_images/step18.jpg"
           }
         },
@@ -296,8 +296,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Prepare the vehicle",
-            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "label": "Reconnect the steering shaft",
+            "body": "<p>Slide the shaft onto the gear input. Install the pinch bolt from the unthreaded side so it threads into the other side correctly. Torque the pinch bolt to the factory specification 36 ft-lbs.</p>",
             "image_1": "shopify://shop_images/step19.jpg"
           }
         },
@@ -306,8 +306,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Prepare the vehicle",
-            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "label": "Install the pump and bracket",
+            "body": "<p>Bolt the pump to the PSC bracket (use threadlocker). Then mount the pump/bracket assembly to the engine block where the OE pump lived (use threadlocker on these bolts as well).<br/></p><p><strong>Torque: 19 ft-lb</strong></p>",
             "image_1": "shopify://shop_images/step20.jpg"
           }
         },
@@ -316,8 +316,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Prepare the vehicle",
-            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "label": "Prep the reservoir",
+            "body": "<p>Before it goes in, snip the small plastic tab at a 45° as shown in the kit notes.<br/></p><p>Install the AN fittings into the reservoir IN (right side) and OUT left ports using hydraulic thread sealant.</p>",
             "image_1": "shopify://shop_images/step21.jpg"
           }
         },
@@ -326,8 +326,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Prepare the vehicle",
-            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "label": "Mount the reservoir",
+            "body": "<p>Bolt the reservoir to the bracket with the (2) 5/16”-18 x 5/8” bolts and 5/16” lock washers (use threadlocker). Rotate the assembly toward the headlight to leave room for the air box.<br/></p><p>Use the provided spacer and the OE bolt to mount the bracket to the frame. &nbsp; &nbsp;&nbsp;</p><p>Torque the reservoir bracket mounting bolt to<strong> 6-8 ft-lbs.</strong><br/>&nbsp; &nbsp;&nbsp;</p>",
             "image_1": "shopify://shop_images/step22.jpg"
           }
         },
@@ -336,8 +336,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Prepare the vehicle",
-            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "label": "High pressure hose — pump to gear",
+            "body": "<p>Install HK2095 from the pump outlet to the gear pressure port. Tighten both ends.<br/><strong>Torque: 27 ft-lb</strong></p><p>Push the two fir tree zip ties into the factory holes in the front crossmember to secure the hose where the OE isolators were.</p><p><strong>NOTE:</strong> Use hydraulic thread sealant where applicable on the pump/adapter fittings.</p>",
             "image_1": "shopify://shop_images/step23.jpg"
           }
         },
@@ -346,8 +346,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Prepare the vehicle",
-            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "label": "Low pressure OUT — pump to reservoir",
+            "body": "<p>Install HA-L154 from the pump OUT to the reservoir OUT port. Connect at the reservoir first, then the pump.<br/><br/><strong>NOTE: </strong>Use hydraulic thread sealant on the reservoir and pump fittings. Test fit the air box to help route the feed line and confirm adequate clearance around the reservoir before final assembly.<br/></p>",
             "image_1": "shopify://shop_images/step24.jpg"
           }
         },
@@ -356,8 +356,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Prepare the vehicle",
-            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "label": "Return from gear — route to cooler",
+            "body": "<ul><li>Loosely install HA-L117 into the gear return port (port closest to the input shaft) with the 90° end at the gear.</li><li>Route under the high pressure line, next to the radiator and condenser, and pass under the rubber condenser seal on the driver side. Reinstall the seal after routing.</li><li>Loosely install HA-L155 to the reservoir IN with the 90° fitting. Route it under the radiator to the front — this will connect to the cooler outlet.<br/></li></ul>",
             "image_1": "shopify://shop_images/step25.jpg",
             "image_3": "shopify://shop_images/step25a.jpg"
           }
