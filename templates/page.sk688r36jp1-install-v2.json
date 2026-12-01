@@ -39,7 +39,7 @@
         "toc_entry_MFPXmD": {
           "type": "toc_entry",
           "settings": {
-            "title": "{{ page.metafields.custom.instructions_toc_header_3.value }}General Information",
+            "title": "Tools Needed",
             "range": "",
             "items": "<p>{{ page.metafields.custom.instructions_toc_content_3 | metafield_tag }}</p>"
           }
@@ -71,22 +71,43 @@
         "kit_category_JbpLyq": {
           "type": "kit_category",
           "settings": {
-            "header": "Box 1",
-            "body": "<ul><li>SG856R— Cylinder Assist Steering Gear</li></ul>"
+            "header": "Steering Gear & Hardware:",
+            "body": "<p>(1) SG688R Big Bore XD Steering Gear w/ pitman arm<br/>(2) M12-1.5 x 100 mm bolts (PSC supplied)<br/>(2) M12 mm deep washers<br/>(2) M12 mm lock washers<br/></p>"
           }
         },
         "kit_category_YcM36D": {
           "type": "kit_category",
           "settings": {
-            "header": "Box 2 — CAK858",
-            "body": "<ul><li>(1) SC2200 – Cylinder Assist® – Single-Ended – 1.5” x 8.0”</li><li>(1) MB34K – Mounting Bracket – Cylinder Assist® – Ram 2500/3500 (2019–2021)</li><li>(1) HK2062 – Hose Kit – Ram 2500/3500 Cylinder Assist® (2014+)</li><li>(1) REXFR10 – Rod End – Female Shank – RH Thread – 5/8-18 FR x 5/8” Ball</li><li>(1) REXMR10-SS – Rod End – Male – 5/8-18 x 5/8” – Shortened .750”</li><li>(2) FSNJ-5/8-18RH – 5/8-18 RH Jam Nut</li><li>(1) FL-SWE715-4PAK – PSC 715 Power Steering Fluid – 4-Quart Pack<br/><br/><br/><br/><br/><br/></li></ul>"
+            "header": "Pump & Remote Reservoir — PK36JP1:",
+            "body": "<p><br/>(1) Power steering pump<br/>(1) Remote reservoir<br/>(1) Pump bracket kit:&nbsp;</p><ul><li>Pump bracket</li><li>(5) M8 1.25 x 30mm flange bolts</li></ul><p>(1) HK2095 high pressure hose + (2) fir tree zip ties (frame mounts)<br/>(1) HA-L154 low pressure pump to reservoir OUT hose & -12 OUT port AN fitting<br/>(1) Reservoir bracket kit:&nbsp;</p><ul><li>Reservoir bracket</li><li>(2) 5/16”-18 x 5/8” bracket to reservoir bolts</li><li>(2) 5/16”-18 x 5/8” bracket to reservoir bolts</li><li>(1) Bracket to frame spacer</li><li>(1) Power steering belt, 90.5” (BT60905)<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/></li></ul>"
           }
         },
         "kit_category_RYU3V8": {
           "type": "kit_category",
           "settings": {
+            "header": "Hose, Hardware & Cooler:",
+            "body": "<p>(1) C212S 12” heat sink fluid cooler<br/>(1) Low pressure hose — Steering Gear to cooler (HA-L117)<br/>(1) Low pressure hose — cooler to reservoir IN &nbsp;(HA -L155)<br/>(2) AN &nbsp;8 to &nbsp;6 adapter fittings (cooler ends)<br/>(1) AN &nbsp;8 to &nbsp;8 adapter fitting (reservoir IN port)<br/>(1) SF11 steering gear return port adapter fitting<br/>(2) 1/4” 20 x 2” bolts (cooler to radiator frame rail)<br/>(4) 1/4” SAE washers<br/>(2) 1/4” 20 lock nuts<br/>(1) Permabond LM113 hydraulic thread sealant &nbsp;(10 mL)<br/></p>"
+          }
+        },
+        "kit_category_wpxXLx": {
+          "type": "kit_category",
+          "settings": {
+            "header": "SR-VT — JK",
+            "body": "<p>(1) SR-VT JK Anti Splash Valve<br/>(1) No Slip Barrel Nut (FSNB)<br/>(1) 1/4” 20 x 1 1/4” flanged hex bolt (SR-VT mount)<br/></p>"
+          }
+        },
+        "kit_category_LiHprN": {
+          "type": "kit_category",
+          "settings": {
+            "header": "Fluid",
+            "body": "<p>PSC 715 Power Steering Fluid — 1 quart 4-pack</p><p><br/><strong>Threadlocker tip:</strong> Use threadlocker on any bolt that doesn’t have a lock washer or lock nut.</p><p><br/><strong>Sealant tip:</strong> Use hydraulic thread sealant on fluid fittings and adapters.<br/></p>"
+          }
+        },
+        "kit_category_9MgN3U": {
+          "type": "kit_category",
+          "settings": {
             "header": "Tools Needed",
-            "body": "<ul><li>Pitman arm puller</li><li>5/8” drill bit</li><li>Torque wrench (up to 180 ft-lbs)</li><li>Standard hand tools</li></ul>"
+            "body": "<ul><li>46 mm socket (for the pitman arm nut)</li><li>Torque wrench capable of 220–240 ft lbs</li><li>1/2” breaker bar with extension (for the belt tensioner)</li><li>Standard hand tools, line cutters, drip pans, and shop rags</li><li>Scissors or a box blade (Step 12)</li><li>Pitman Arm puller or hammer (Step 14)</li><li>Pry bar (Step 15)</li></ul><p><strong>Torque notes</strong></p><p>PSC Components</p><ul><li>Pitman Arm Nut (30 mm): 220-240 ft-lbs</li><li>Steering Gear Mounting Bolts (M12): 87 ft-lbs</li><li>Steering Shaft Coupler Pinch Bolt (M8): 33 ft-lbs</li><li>SF11 AN Adapter Fitting (M16-1.50): 20 ft-lbs</li><li>Pump-to-Steering Gear Hose Fittings: 25 ft-lbs</li><li>Pump-to-Bracket Bolts (M8): 25 ft-lbs</li><li>Pump Bracket-to-Engine Block Bolts (M8): 25 ft-lbs</li><li>Reservoir-to-MB60 Bracket Bolts (5/16”): 18-20 ft-lbs</li><li>MB60 Bracket-to-Frame Bolt (1/4”): 6-8 ft-lbs</li><li>SR-VT Mounting Bolt (1/4”): 6-8 ft-lbs</li></ul><p>Reinstalled OE Components</p><ul><li>Track Bar-to-Frame Bolt (M14): 125 ft-lbs</li><li>Drag Link End-to-Pitman Arm Stud Nut: 77 ft-lbs</li><li>Coolant Reservoir Mounting Bolt (M8): 20 ft-lbs</li></ul><p></p><p><strong>General Note</strong><br/>For any factory suspension, steering, or OE hardware not specifically listed above, refer to the Jeep service manual for the appropriate torque specification.<br/></p>"
           }
         },
         "step_K6k3PQ": {
@@ -94,8 +115,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Center & Lock the Steering Wheel",
-            "body": "<p>Center and lock the steering wheel so the new steering gear lines up exactly like the old one.<br/>(Photo shown is from a previous build, but the process is the same.)</p>",
+            "label": "Prop the hood safely",
+            "body": "<p>Fold it back against the windshield and pad the contact points so you don’t scuff paint or glass.</p>",
             "image_1": "shopify://shop_images/step1.jpg"
           }
         },
@@ -394,6 +415,9 @@
         "kit_category_JbpLyq",
         "kit_category_YcM36D",
         "kit_category_RYU3V8",
+        "kit_category_wpxXLx",
+        "kit_category_LiHprN",
+        "kit_category_9MgN3U",
         "step_K6k3PQ",
         "step_p4UDTU",
         "step_mPKCht",
@@ -438,9 +462,9 @@
         "part_numbers": "<p>{{ page.metafields.custom.part_number.value }}SK688R36JP1</p>",
         "toc_title": "TABLE OF CONTENTS",
         "before_title": "General Information",
-        "before_body": "<p><strong>Before You Start</strong><br/>Park the vehicle on a level surface, set the parking brake, chock the rear wheels, and support the vehicle safely if it will be raised during installation.<br/><br/>Wear safety glasses, gloves, and use the proper tools for the job. Keep loose clothing and jewelry away from moving components.<br/><br/>This PSC Steering Kit can be installed in a home garage using common hand tools. Before you begin, read through the entire guide so you understand the process and have everything you’ll need on hand.<br/><br/>If you’re installing the Big Bore XD Steering Gear, plan on having a helper. The steering gear weighs approximately 57 lbs and can be difficult to position while starting the mounting bolts. An extra set of hands makes installation much easier and safer.<br/><br/><strong>Warranty Information</strong><br/>For warranty coverage to apply, this system must be installed as a complete PSC steering system using the PSC pump, steering gear, reservoir, SR-VT, cooler, and supplied hoses. These components are engineered and tested to work together as a complete package.<br/><br/><strong>Installation Notes</strong><br/>Every Jeep is a little different. Factory build variations, aftermarket parts, previous repairs, and accessory installations can affect routing and component placement. Your underhood layout may not look exactly like the photos in this guide, but the installation process remains the same.<br/><br/>Vehicles equipped with aftermarket accessories such as superchargers, intercoolers, onboard air systems, auxiliary coolers, or other modifications may require additional routing adjustments during installation.</p>",
+        "before_body": "<p><strong>Before You Start</strong><br/>Park the vehicle on a level surface, set the parking brake, chock the rear wheels, and support the vehicle safely if it will be raised during installation.<br/><br/>Wear safety glasses, gloves, and use the proper tools for the job. Keep loose clothing and jewelry away from moving components.<br/><br/>This PSC Steering Kit can be installed in a home garage using common hand tools. Before you begin, read through the entire guide so you understand the process and have everything you’ll need on hand.<br/><br/>If you’re installing the Big Bore XD Steering Gear, plan on having a helper. The steering gear weighs approximately 57 lbs and can be difficult to position while starting the mounting bolts. An extra set of hands makes installation much easier and safer.<br/><strong><br/>Warranty Information</strong><br/>For warranty coverage to apply, this system must be installed as a complete PSC steering system using the PSC pump, steering gear, reservoir, SR-VT, cooler, and supplied hoses. These components are engineered and tested to work together as a complete package.<br/><br/><strong>Installation Notes</strong><br/>Every Jeep is a little different. Factory build variations, aftermarket parts, previous repairs, and accessory installations can affect routing and component placement. Your underhood layout may not look exactly like the photos in this guide, but the installation process remains the same.<br/><br/>Vehicles equipped with aftermarket accessories such as superchargers, intercoolers, onboard air systems, auxiliary coolers, or other modifications may require additional routing adjustments during installation.</p>",
         "kit_title": "What’s in the Kit",
-        "install_title": "",
+        "install_title": "Installation",
         "custom_section_title": "Bleeding Procedure",
         "custom_section_body": "<p><br/>It’s critical to purge all the air out of the system to prevent damage to the pump.</p><p><br/><strong>Step 1:</strong> With the engine off, jack up the front of the vehicle and put jack stands under the front axle. This makes the bleeding process easier.</p><p><br/><strong>Step 2:</strong> Add PSC fluid to the reservoir until it’s about 1” to 1-1/2” from the top or with an<br/>OEM reservoir keep the level between min and max.</p><p><strong>NOTE:</strong> With a PSC reservoir make sure<br/>the filter submerged in fluid at all times.</p><p><br/><strong>Step 3:</strong> Turn the steering wheel lock-to-lock (all the way right and all the way left) to pull more fluid through the system. Keep adding fluid a little at a time, checking the level after each round — whether that’s with a dipstick, sight glass, or fill plug — until it’s consistently sitting where it should be. You’re looking for steady, not bouncing around.</p><p><br/><strong>Step 4:</strong> Put the cap on the reservoir and start the engine for about 30 seconds—but do not turn the steering wheel yet.<br/></p><p><strong>NOTE:</strong> The fluid level in the reservoir will drop and get aerated. Letting a few minutes pass between startups will allow air bubbles to work their way out of the system. Refill the reservoir<br/>and repeat this process a couple of times.</p><p><br/><strong>Step 5:</strong> Start the engine and turn the steering wheel completely right and then left 10-15 times. Shut the engine off and let the vehicle sit for 10 minutes. Check and add fluid as necessary. Repeat this process 3-4 times. At this point the fluid level should move about one inch up or down when cycling the steering, and no bubbles should be visible in the reservoir<br/><br/><strong>Step 6:</strong> Lower the vehicle to the ground and repeat the process above one more time. Check<br/>the fluid level again.</p><p><br/><strong>Step 7:</strong> Take the vehicle for a test drive. Listen for pump noise-that’s a sign of fluid aeration. If you hear it, shut the vehicle off to let the bubbles dissipate. If noise keeps coming back, double check the low-pressure lines and make sure all fittings are tight. Top off the fluid and drive the vehicle again. Let the system cool down once you believe it’s properly bled.</p><p><br/><strong>Step 8:</strong> Remove the reservoir cap and have someone start the vehicle while you watch the fluid level. If the level drops on startup, there’s still air in the system. If it stays steady, you’ll be good.</p><p><strong>NOTE:</strong> Getting all the air out of the system can take some time. If the pump is whining, you are aerating the fluid which is not good for the pump. If you’re running your vehicle for an extended time and your pump has not stopped whining, it needs to&nbsp;<br/><br/><br/></p>",
         "contact_title": "CONTACT US",
