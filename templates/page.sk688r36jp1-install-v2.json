@@ -96,8 +96,7 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "Center & Lock the Steering Wheel",
             "body": "<p>Center and lock the steering wheel so the new steering gear lines up exactly like the old one.<br/>(Photo shown is from a previous build, but the process is the same.)</p>",
-            "image_1": "{{ page.metafields.custom.instructions_step_1_image.value }}",
-            "image_2": "shopify://shop_images/step_1_54590e58-6863-495d-af0f-6a3d8877b978.png"
+            "image_1": "shopify://shop_images/step1.jpg"
           }
         },
         "step_p4UDTU": {
@@ -107,7 +106,7 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "{{ page.metafields.custom.instructions_step_2.value }}",
             "body": "<p><strong>Remove and discard:</strong></p><ul><li>All factory belts</li><li>Factory accessory brackets</li><li>Factory accessories</li><li>OEM water pump and housing&nbsp;<br/></li></ul><p><strong>Remove and retain for installation:</strong></p><ul><li>Alternator</li><li>A/C compressor</li><li>If your A/C uses a stretch belt, OEMs recommend replacing it.<br/><br/><br/><br/><br/></li></ul>",
-            "image_1": "shopify://shop_images/step_2_7ceda34b-19dd-460c-a90d-f133d00807df.png"
+            "image_1": "shopify://shop_images/step2.jpg"
           }
         },
         "step_mPKCht": {
@@ -117,7 +116,8 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "Remove Factory Lines",
             "body": "<p>Loosen and remove both factory steering lines.&nbsp;</p><p><br/>Drain fluid into a pan and set lines aside.</p>",
-            "image_1": "{{ page.metafields.custom.instructions_step_3_image.value }}"
+            "image_1": "shopify://shop_images/step3.jpg",
+            "image_2": "shopify://shop_images/step3a.jpg"
           }
         },
         "step_Ti9JPh": {
@@ -127,7 +127,7 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "Pull the Pitman Arm",
             "body": "<p>Remove the nut and washer, then use a pitman arm puller to remove the arm completely.</p><p><br/><strong>Tip: </strong>Before you pull the old steering gear, take note of the angle the pitman arm is pointing. That way, when you drop the new steering gear in, everything lines up exactly like the original.<br/></p>",
-            "image_1": "shopify://shop_images/step_4_405e7f11-6bbc-4fad-bdb2-b710cecf97de.png"
+            "image_1": "shopify://shop_images/step4.jpg"
           }
         },
         "step_g4dyXM": {
@@ -137,7 +137,7 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "Remove Steering Gear",
             "body": "<p>Take out the (3) bolts that go through the frame and hold the steering gear in place.</p><p><br/>It helps to have someone underneath supporting the gear while you back the bolts out.</p><p><br/>Once it’s free, <strong>pull the gear out through the bottom</strong>.<br/></p>",
-            "image_1": "{{ page.metafields.custom.instructions_step_5_image.value }}"
+            "image_1": "shopify://shop_images/step5.jpg"
           }
         },
         "step_xkAxXJ": {
@@ -147,7 +147,7 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "Prep for Install",
             "body": "<p>Remove the (2) cylinder assist port caps from the steering gear.&nbsp;</p><p><br/>Clean and inspect all mounting and sealing surfaces before installation.</p><p><br/>Install the new O-rings supplied with the steering gear onto the factory power steering line fittings.<br/></p>",
-            "image_1": "shopify://shop_images/step_6_6c55b38a-7d86-4602-85e8-b9bac83f17be.png"
+            "image_1": "shopify://shop_images/step6.jpg"
           }
         },
         "step_Mw8NCM": {
@@ -157,7 +157,7 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "Install New Gear",
             "body": "<p>Use the (3) factory bolts. Torque to 115 ft-lbs.</p>",
-            "image_1": "{{ page.metafields.custom.instructions_step_7_image.value }}"
+            "image_1": "shopify://shop_images/step7.jpg"
           }
         },
         "step_V3gA8w": {
@@ -167,7 +167,7 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "Install Pitman Arm",
             "body": "<p>Factory arm goes back on with lock-nut and washer. Torque to 180 ft-lbs.<br/></p>",
-            "image_1": "shopify://shop_images/step_8_3a9358bd-5732-4216-9a82-6e27e698f700.png"
+            "image_1": "shopify://shop_images/step8.jpg"
           }
         },
         "step_ffDf7T": {
@@ -177,7 +177,7 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "Reconnect Factory Lines",
             "body": "<p>Install in the same ports and tighten.</p>",
-            "image_1": "{{ page.metafields.custom.instructions_step_9_image.value }}"
+            "image_1": "shopify://shop_images/step9.jpg"
           }
         },
         "step_qHpddh": {
@@ -187,7 +187,7 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "Reattach Steering Shaft",
             "body": "<p>Slide the coupler fully onto the gear and secure with the factory bolt.<br/></p>",
-            "image_1": "{{ page.metafields.custom.instructions_step_10_image.value }}"
+            "image_1": "shopify://shop_images/step10.jpg"
           }
         },
         "step_Y3Vxd7": {
@@ -197,7 +197,7 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "Drill Stabilizer Mount",
             "body": "<p>Use a 5/8” bit to enlarge the factory hole for the supplied hardware.<br/><br/><br/><br/></p>",
-            "image_1": "shopify://shop_images/step_11_2fc4e0b0-4ac0-4911-b843-7195d3936cb4.png"
+            "image_1": "shopify://shop_images/step11.jpg"
           }
         },
         "step_kNUzab": {
@@ -207,7 +207,7 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "Assemble Cylinder Kit",
             "body": "<ul><li>Thread heim joints and lock nuts.&nbsp;</li><li>Stationary side mounts to axle with spacers.<br/></li></ul>",
-            "image_1": "shopify://shop_images/step_12_b97ed09f-0483-4a0a-9d32-70c7eddd3acb.png"
+            "image_1": "shopify://shop_images/step12.jpg"
           }
         },
         "step_8XM3YY": {
@@ -217,7 +217,7 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "Install Tie-Rod Bracket",
             "body": "<p>Using the two factory bolts, install the tie‑rod mount bracket as shown above.<br/>Install the bolts from the bottom up and secure them with the factory nuts.</p><p><br/>The shaft side of the Cylinder Assist will mount to this bracket using the supplied hardware.</p><p><strong>Torque specs:</strong></p><ul><li>Tie‑rod link bolts: 50 ft‑lbs</li><li>Cylinder mount bolt: 70 ft‑lbs<br/></li></ul><p><br/></p>",
-            "image_1": "shopify://shop_images/step_13_e07c1622-f4c5-4a13-845f-e06fb5e4fc3c.png"
+            "image_1": "shopify://shop_images/step13.jpg"
           }
         },
         "step_cHqj7f": {
@@ -227,7 +227,7 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "Connect High-Pressure Lines",
             "body": "<p>Use the HA-H2062-P hose, the longer hose in this kit, on the top port of the gear.</p><p><br/>Angle lines forward for clearance.<br/></p>",
-            "image_1": "{{ page.metafields.custom.instructions_step_14_image.value }}"
+            "image_1": "shopify://shop_images/step14.jpg"
           }
         },
         "step_byGprp": {
@@ -237,7 +237,7 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "Connect Cylinder Lines",
             "body": "<p>Longer hose to passenger side, shorter to driver side.&nbsp;</p><p><br/>Angle fittings inward.</p>",
-            "image_1": "shopify://shop_images/step_15_1193e32a-ee96-4f84-8350-6c96a337cd6b.png"
+            "image_1": "shopify://shop_images/step15.jpg"
           }
         },
         "step_rhGMA9": {
@@ -247,7 +247,7 @@
             "header": "{{ page.metafields.custom.step.value }}",
             "label": "Secure Hoses",
             "body": "<p>Drill (2) ¼” holes in cross member for “P” clamps. Zip-tie lines together toward cylinder.</p>",
-            "image_1": "shopify://shop_images/step_16_911181c8-4d21-4f1b-a304-82872d063ea1.png"
+            "image_1": "shopify://shop_images/step16.jpg"
           }
         },
         "step_CeQMB4": {
@@ -256,7 +256,8 @@
             "image_position": "right",
             "header": "",
             "label": "Check Movement",
-            "body": "<p>With vehicle lifted, cycle steering lock-to-lock. Confirm smooth travel and no binding</p>"
+            "body": "<p>With vehicle lifted, cycle steering lock-to-lock. Confirm smooth travel and no binding</p>",
+            "image_1": "shopify://shop_images/step17.jpg"
           }
         },
         "step_e66zbV": {
@@ -265,7 +266,121 @@
             "image_position": "split",
             "header": "STEP",
             "label": "Bleed the System",
-            "body": "<p>The final step is bleeding your steering system. Follow the bleeding procedure on the next two pages.</p><p><strong>IMPORTANT:&nbsp;</strong></p><p>Don’t rush this step. Bleeding the system is one of the most important parts of the installation. Take your time and follow the procedure as closely as possible to remove all air from the system and ensure proper steering performance.</p>"
+            "body": "<p>The final step is bleeding your steering system. Follow the bleeding procedure on the next two pages.</p><p><strong>IMPORTANT:&nbsp;</strong></p><p>Don’t rush this step. Bleeding the system is one of the most important parts of the installation. Take your time and follow the procedure as closely as possible to remove all air from the system and ensure proper steering performance.</p>",
+            "image_1": "shopify://shop_images/step18.jpg"
+          }
+        },
+        "step_JLXbhr": {
+          "type": "step",
+          "settings": {
+            "image_position": "right",
+            "header": "STEP",
+            "label": "Prepare the vehicle",
+            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "image_1": "shopify://shop_images/step19.jpg"
+          }
+        },
+        "step_LkCjG4": {
+          "type": "step",
+          "settings": {
+            "image_position": "right",
+            "header": "STEP",
+            "label": "Prepare the vehicle",
+            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "image_1": "shopify://shop_images/step20.jpg"
+          }
+        },
+        "step_ffttWE": {
+          "type": "step",
+          "settings": {
+            "image_position": "right",
+            "header": "STEP",
+            "label": "Prepare the vehicle",
+            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "image_1": "shopify://shop_images/step21.jpg"
+          }
+        },
+        "step_yULP3U": {
+          "type": "step",
+          "settings": {
+            "image_position": "right",
+            "header": "STEP",
+            "label": "Prepare the vehicle",
+            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "image_1": "shopify://shop_images/step22.jpg"
+          }
+        },
+        "step_DyBY77": {
+          "type": "step",
+          "settings": {
+            "image_position": "right",
+            "header": "STEP",
+            "label": "Prepare the vehicle",
+            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "image_1": "shopify://shop_images/step23.jpg"
+          }
+        },
+        "step_nKBbMJ": {
+          "type": "step",
+          "settings": {
+            "image_position": "right",
+            "header": "STEP",
+            "label": "Prepare the vehicle",
+            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "image_1": "shopify://shop_images/step24.jpg"
+          }
+        },
+        "step_3EYLAz": {
+          "type": "step",
+          "settings": {
+            "image_position": "right",
+            "header": "STEP",
+            "label": "Prepare the vehicle",
+            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "image_1": "shopify://shop_images/step25.jpg",
+            "image_3": "shopify://shop_images/step25a.jpg"
+          }
+        },
+        "step_ChexTP": {
+          "type": "step",
+          "settings": {
+            "image_position": "right",
+            "header": "STEP",
+            "label": "Prepare the vehicle",
+            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "image_1": "shopify://shop_images/step26.jpg",
+            "image_2": "shopify://shop_images/step26b.jpg"
+          }
+        },
+        "step_qdURgr": {
+          "type": "step",
+          "settings": {
+            "image_position": "right",
+            "header": "STEP",
+            "label": "Prepare the vehicle",
+            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "image_1": "shopify://shop_images/step27.jpg"
+          }
+        },
+        "step_zTBNYc": {
+          "type": "step",
+          "settings": {
+            "image_position": "right",
+            "header": "STEP",
+            "label": "Prepare the vehicle",
+            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "image_1": "shopify://shop_images/step28a.jpg"
+          }
+        },
+        "step_6mVtrQ": {
+          "type": "step",
+          "settings": {
+            "image_position": "split",
+            "header": "STEP",
+            "label": "Prepare the vehicle",
+            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "image_1": "shopify://shop_images/step29.jpg",
+            "image_3": "shopify://shop_images/step29a.jpg"
           }
         }
       },
@@ -296,7 +411,18 @@
         "step_byGprp",
         "step_rhGMA9",
         "step_CeQMB4",
-        "step_e66zbV"
+        "step_e66zbV",
+        "step_JLXbhr",
+        "step_LkCjG4",
+        "step_ffttWE",
+        "step_yULP3U",
+        "step_DyBY77",
+        "step_nKBbMJ",
+        "step_3EYLAz",
+        "step_ChexTP",
+        "step_qdURgr",
+        "step_zTBNYc",
+        "step_6mVtrQ"
       ],
       "name": "PSC Installation Guide",
       "settings": {
