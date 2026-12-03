@@ -71,43 +71,50 @@
         "kit_category_JbpLyq": {
           "type": "kit_category",
           "settings": {
-            "header": "Steering Gear & Hardware:",
-            "body": "<p>(1) SG688R Big Bore XD Steering Gear w/ pitman arm<br/>(2) M12-1.5 x 100 mm bolts (PSC supplied)<br/>(2) M12 mm deep washers<br/>(2) M12 mm lock washers<br/></p>"
+            "header": "SG755R",
+            "body": "<p>– Steering Gear<br/></p>"
           }
         },
         "kit_category_YcM36D": {
           "type": "kit_category",
           "settings": {
-            "header": "Pump & Remote Reservoir — PK36JP1:",
-            "body": "<p><br/>(1) Power steering pump<br/>(1) Remote reservoir<br/>(1) Pump bracket kit:&nbsp;</p><ul><li>Pump bracket</li><li>(5) M8 1.25 x 30mm flange bolts</li></ul><p>(1) HK2095 high pressure hose + (2) fir tree zip ties (frame mounts)<br/>(1) HA-L154 low pressure pump to reservoir OUT hose & -12 OUT port AN fitting<br/>(1) Reservoir bracket kit:&nbsp;</p><ul><li>Reservoir bracket</li><li>(2) 5/16”-18 x 5/8” bracket to reservoir bolts</li><li>(2) 5/16”-18 x 5/8” bracket to reservoir bolts</li><li>(1) Bracket to frame spacer</li><li>(1) Power steering belt, 90.5” (BT60905)<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/></li></ul>"
+            "header": "SCRK6",
+            "body": "<p>– Cylinder Assist Heim Kit</p>"
           }
         },
         "kit_category_RYU3V8": {
           "type": "kit_category",
           "settings": {
-            "header": "Hose, Hardware & Cooler:",
-            "body": "<p>(1) C212S 12” heat sink fluid cooler<br/>(1) Low pressure hose — Steering Gear to cooler (HA-L117)<br/>(1) Low pressure hose — cooler to reservoir IN &nbsp;(HA -L155)<br/>(2) AN &nbsp;8 to &nbsp;6 adapter fittings (cooler ends)<br/>(1) AN &nbsp;8 to &nbsp;8 adapter fitting (reservoir IN port)<br/>(1) SF11 steering gear return port adapter fitting<br/>(2) 1/4” 20 x 2” bolts (cooler to radiator frame rail)<br/>(4) 1/4” SAE washers<br/>(2) 1/4” 20 lock nuts<br/>(1) Permabond LM113 hydraulic thread sealant &nbsp;(10 mL)<br/></p>"
+            "header": "HK2065",
+            "body": "<p>– Cylinder Assist Hose Kit<br/></p>"
           }
         },
         "kit_category_wpxXLx": {
           "type": "kit_category",
           "settings": {
-            "header": "SR-VT — JK",
-            "body": "<p>(1) SR-VT JK Anti Splash Valve<br/>(1) No Slip Barrel Nut (FSNB)<br/>(1) 1/4” 20 x 1 1/4” flanged hex bolt (SR-VT mount)<br/></p>"
+            "header": "SC2200",
+            "body": "<p>– Steering Cylinder<br/></p>"
           }
         },
         "kit_category_LiHprN": {
           "type": "kit_category",
           "settings": {
+            "header": "TRCL1.75",
+            "body": "<p>– Tie Rod Mounting Clamp</p>"
+          }
+        },
+        "kit_category_QeiBJ8": {
+          "type": "kit_category",
+          "settings": {
             "header": "Fluid",
-            "body": "<p>PSC 715 Power Steering Fluid — 1 quart 4-pack</p><p><br/><strong>Threadlocker tip:</strong> Use threadlocker on any bolt that doesn’t have a lock washer or lock nut.</p><p><br/><strong>Sealant tip:</strong> Use hydraulic thread sealant on fluid fittings and adapters.<br/></p>"
+            "body": "<p>&nbsp;— PSC 715 Steering Fluid 4 qts<br/></p>"
           }
         },
         "kit_category_9MgN3U": {
           "type": "kit_category",
           "settings": {
             "header": "Tools Needed",
-            "body": "<ul><li>46 mm socket (for the pitman arm nut)</li><li>Torque wrench capable of 220–240 ft lbs</li><li>1/2” breaker bar with extension (for the belt tensioner)</li><li>Standard hand tools, line cutters, drip pans, and shop rags</li><li>Scissors or a box blade (Step 12)</li><li>Pitman Arm puller or hammer (Step 14)</li><li>Pry bar (Step 15)</li></ul><p><strong>Torque notes</strong></p><p>PSC Components</p><ul><li>Pitman Arm Nut (30 mm): 220-240 ft-lbs</li><li>Steering Gear Mounting Bolts (M12): 87 ft-lbs</li><li>Steering Shaft Coupler Pinch Bolt (M8): 33 ft-lbs</li><li>SF11 AN Adapter Fitting (M16-1.50): 20 ft-lbs</li><li>Pump-to-Steering Gear Hose Fittings: 25 ft-lbs</li><li>Pump-to-Bracket Bolts (M8): 25 ft-lbs</li><li>Pump Bracket-to-Engine Block Bolts (M8): 25 ft-lbs</li><li>Reservoir-to-MB60 Bracket Bolts (5/16”): 18-20 ft-lbs</li><li>MB60 Bracket-to-Frame Bolt (1/4”): 6-8 ft-lbs</li><li>SR-VT Mounting Bolt (1/4”): 6-8 ft-lbs</li></ul><p>Reinstalled OE Components</p><ul><li>Track Bar-to-Frame Bolt (M14): 125 ft-lbs</li><li>Drag Link End-to-Pitman Arm Stud Nut: 77 ft-lbs</li><li>Coolant Reservoir Mounting Bolt (M8): 20 ft-lbs</li></ul><p></p><p><strong>General Note</strong><br/>For any factory suspension, steering, or OE hardware not specifically listed above, refer to the Jeep service manual for the appropriate torque specification.<br/></p>"
+            "body": "<p><strong>Hand Tools</strong></p><ul><li>Full metric socket set</li><li>Ratchet with short and long extensions</li><li>Wrenches for power steering line fittings</li><li>Torx bits (for inner fender hardware)</li><li>Flathead screwdriver or trim tool (for clips and covers)</li></ul><p><strong>Specialty Tools</strong></p><ul><li>46 mm socket (for pitman arm nut when replacing the steering gear)</li><li>Torque wrench capable of 220–240 ft-lbs</li><li>Pitman arm puller</li><li>Ratchet strap, bungee, or steering wheel holding tool (to keep the wheel centered)</li></ul><p><strong>Front End / Suspension Tools</strong></p><ul><li>5/8” wrench or socket (for cylinder bracket hardware)</li><li>Tie rod clamp hardware tools (matching TRCL1.75 fasteners)</li></ul><p><strong>Fluid & Draining Supplies</strong></p><ul><li>Drain pan for old power steering fluid</li><li>Shop towels/rags</li></ul><p><strong>Helpful but Optional</strong></p><ul><li>Impact gun (speeds up larger fasteners)</li><li>Panel clip pliers (inner fender comes out easier)</li><li>Small pry tool for accessing the steering intermediate shaft cover</li></ul>"
           }
         },
         "step_K6k3PQ": {
@@ -436,6 +443,7 @@
         "kit_category_RYU3V8",
         "kit_category_wpxXLx",
         "kit_category_LiHprN",
+        "kit_category_QeiBJ8",
         "kit_category_9MgN3U",
         "step_K6k3PQ",
         "step_p4UDTU",
