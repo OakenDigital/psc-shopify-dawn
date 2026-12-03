@@ -367,8 +367,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Prepare the vehicle",
-            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "label": "Assemble the cooler on the bench",
+            "body": "<ul><li>Install the fittings and plugs in the C212S cooler. Use O-rings on the AN side at the cooler and lubricate the O-rings with clean oil before installation.</li><li>Fitting layout: one AN fitting top-left, one AN fitting bottom right.</li><li>Bolt the cooler to the 16.302 bracket using (2) M6 T-slot nuts and (2) M6 x 12 BHCS bolts. Mount the cooler in the bottom holes of the bracket and center it.</li></ul>",
             "image_1": "shopify://shop_images/step26.jpg",
             "image_2": "shopify://shop_images/step26b.jpg"
           }
@@ -378,8 +378,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Prepare the vehicle",
-            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "label": "Mount the cooler and aim the fittings",
+            "body": "<ul><li>Loosely install both 45° fittings on the cooler/bracket assembly.</li><li>Fasten the bracket assembly to the core support using (4) FSHST 1/4” × 1.0 self-tapping screws.</li><li>The cooler bracket will float above the lower brace when installed. This is normal and will not contact the brace.<br/><br/><br/></li></ul>",
             "image_1": "shopify://shop_images/step27.jpg"
           }
         },
@@ -388,8 +388,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Prepare the vehicle",
-            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "label": "Tighten everything up",
+            "body": "<p>Go back and tighten all hoses and fittings now that routing is set.<br/></p><p><strong>NOTE: </strong>Don’t over-tighten aluminum fittings. Excessive torque can crack the fittings and cause leaks. Do not exceed 20 ft-lbs. Snug and sealed is the goal.<br/></p>",
             "image_1": "shopify://shop_images/step28a.jpg"
           }
         },
@@ -398,10 +398,29 @@
           "settings": {
             "image_position": "split",
             "header": "STEP",
-            "label": "Prepare the vehicle",
-            "body": "<ul><li>Disconnect the battery and secure the vehicle.</li></ul>",
+            "label": "Install the SR-VT and route the vent",
+            "body": "<ul><li>Mount the SR-VT JK Anti Splash Valve on the driver side of the radiator near the reservoir.</li><li>Use the No Slip Barrel Nut (FSNB) and the 1/4” 20 x 1 1/4” bolt to secure it.</li><li>Route the reservoir vent tube under the top plastic cover across the radiator and into the SR-VT.</li></ul>",
             "image_1": "shopify://shop_images/step29.jpg",
             "image_3": "shopify://shop_images/step29a.jpg"
+          }
+        },
+        "step_WeXqTa": {
+          "type": "step",
+          "settings": {
+            "image_position": "right",
+            "header": "STEP",
+            "label": "Install the new belt and alternator",
+            "body": "<ul><li>Lay the BT60905 (90.5”) belt in place but leave it off the power steering pump pulley for now.</li><li>Reinstall the alternator with the four OE bolts.</li><li>Slip the belt over the alternator pulley.</li><li>Use the breaker bar on the tensioner (clockwise) and finish routing the belt onto the pump pulley.</li></ul><p><strong>NOTE:</strong> Double check the belt path: ribbed side to ribbed pulleys, smooth side to smooth pulleys.<br/>Installing a PSC Cylinder Assist® kit too? Do that now using the CAK guide, then come back here to finish up.<br/></p>",
+            "image_1": "shopify://shop_images/step30.jpg"
+          }
+        },
+        "step_DifbdA": {
+          "type": "step",
+          "settings": {
+            "image_position": "right",
+            "header": "STEP",
+            "label": "Reinstall Front-End Components & Reconnect Power",
+            "body": "<ul><li>Reinstall the track bar at the frame. With the wheels pointed straight ahead, adjust the drag link end until it aligns with the pitman arm. Minor adjustments may be required to center the steering wheel after the initial test drive.</li><li>Reinstall the grille, running lights, coolant reservoir, air box, and intake tube (reverse of removal).</li><li>Reconnect the battery.<br/></li></ul>"
           }
         }
       },
@@ -446,7 +465,9 @@
         "step_ChexTP",
         "step_qdURgr",
         "step_zTBNYc",
-        "step_6mVtrQ"
+        "step_6mVtrQ",
+        "step_WeXqTa",
+        "step_DifbdA"
       ],
       "name": "PSC Installation Guide",
       "settings": {
