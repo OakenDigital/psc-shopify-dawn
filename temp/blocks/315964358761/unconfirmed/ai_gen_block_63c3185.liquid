@@ -1,6 +1,74 @@
+{% doc %}
+  @prompt
+    Create a replacement version of the PSC install-guides table currently selected on the psc-install-guides page template. Keep the existing table untouched so the merchant can compare before replacing it. Match the current table's font, sizing, spacing, columns, download image, and mobile horizontal scrolling. Reuse its existing 21 guide records, PDF URLs, shared download image, headings, and row-order values if accessible; never invent guide content or destination URLs. Add a separate editable Web guide URL to every guide record, kept together with that guide's text and PDF URL when reordered. In the existing last column, display an underlined 'View online' text link beside the existing PDF download image, with comfortable spacing and stacking within the cell on narrow screens if needed. Web links open in the same tab; retain existing PDF opening behavior. Show View online only when that row has a Web guide URL. Make its shared label editable. Preserve the current row-order mechanism and all existing PDF functionality. Do not add a sixth column, change other sections, or change page template assignments. The merchant wants to preview this two-link layout; do not invent links merely to make the preview populated.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+{% style %}
+  .ai-guides-{{ ai_gen_id }} { display: block; width: {{ block.settings.desktop_width_percent }}%; max-width: 100%; font-family: var(--font-body-family, sans-serif); color: rgb(var(--color-foreground, 18,18,18)); }
+  .ai-guides-scroll-{{ ai_gen_id }} { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ai-guides-table-{{ ai_gen_id }} { width: 100%; min-width: 680px; border-collapse: collapse; font-size: 16px; line-height: 1.4; }
+  .ai-guides-table-{{ ai_gen_id }} th, .ai-guides-table-{{ ai_gen_id }} td { padding: 12px 14px; border: 1px solid rgba(var(--color-foreground, 18,18,18), .2); text-align: left; vertical-align: middle; }
+  .ai-guides-table-{{ ai_gen_id }} th { font-weight: 700; }
+  .ai-guides-actions-{{ ai_gen_id }} { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .ai-guides-online-{{ ai_gen_id }} { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+  .ai-guides-download-{{ ai_gen_id }} img { display: block; width: auto; max-width: 100%; height: auto; }
+  @media screen and (max-width: 600px) { .ai-guides-actions-{{ ai_gen_id }} { gap: 12px; } }
+{% endstyle %}
+<psc-guides-{{ ai_gen_id }} class="ai-guides-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-guides-scroll-{{ ai_gen_id }}" tabindex="0" aria-label="Scrollable installation guides table">
+    <table class="ai-guides-table-{{ ai_gen_id }}">
+      <thead><tr><th>{{ block.settings.heading_one | escape }}</th><th>{{ block.settings.heading_two | escape }}</th><th>{{ block.settings.heading_three | escape }}</th><th>{{ block.settings.heading_four | escape }}</th><th>{{ block.settings.heading_five | escape }}</th></tr></thead>
+      <tbody>
+        {% for desired_order in (1..21) %}
+          {% for guide_index in (1..21) %}
+            {% assign order_key = 'guide_' | append: guide_index | append: '_order' %}
+            {% if block.settings[order_key] == desired_order %}
+              {% assign title_key = 'guide_' | append: guide_index | append: '_title' %}
+              {% assign value_one_key = 'guide_' | append: guide_index | append: '_value_one' %}
+              {% assign value_two_key = 'guide_' | append: guide_index | append: '_value_two' %}
+              {% assign value_three_key = 'guide_' | append: guide_index | append: '_value_three' %}
+              {% assign pdf_key = 'guide_' | append: guide_index | append: '_pdf_url' %}
+              {% assign web_key = 'guide_' | append: guide_index | append: '_web_url' %}
+              {% assign title_value = block.settings[title_key] %}
+              {% assign value_one = block.settings[value_one_key] %}
+              {% assign value_two = block.settings[value_two_key] %}
+              {% assign value_three = block.settings[value_three_key] %}
+              {% assign pdf_url = block.settings[pdf_key] %}
+              {% assign web_url = block.settings[web_key] %}
+              {% if title_value != blank or value_one != blank or value_two != blank or value_three != blank or pdf_url != blank or web_url != blank %}
+                <tr><td>{{ title_value | escape }}</td><td>{{ value_one | escape }}</td><td>{{ value_two | escape }}</td><td>{{ value_three | escape }}</td><td><div class="ai-guides-actions-{{ ai_gen_id }}">{% if web_url != blank %}<a class="ai-guides-online-{{ ai_gen_id }}" href="{{ web_url }}">{{ block.settings.online_label | escape }}</a>{% endif %}{% if pdf_url != blank %}<a class="ai-guides-download-{{ ai_gen_id }}" href="{{ pdf_url }}" target="_blank" rel="noopener">{% if block.settings.download_image %}<img src="{{ block.settings.download_image | image_url: width: 240 }}" alt="Download PDF" loading="lazy" width="{{ block.settings.download_image.width }}" height="{{ block.settings.download_image.height }}">{% else %}Download PDF{% endif %}</a>{% endif %}</div></td></tr>
+              {% endif %}
+            {% endif %}
+          {% endfor %}
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</psc-guides-{{ ai_gen_id }}>
 {% schema %}
- {
-   "name": "AI_Block",
-   "tag": "shopify-ai-generated-block"
- }
+{
+  "name": "Install guides preview",
+  "tag": null,
+  "class": "install-guides-preview",
+  "settings": [
+    {"type":"range","id":"desktop_width_percent","label":"Desktop width","min":50,"max":100,"step":5,"unit":"%","default":100},
+    {"type":"header","content":"Table headings"},
+    {"type":"text","id":"heading_one","label":"Heading one"},
+    {"type":"text","id":"heading_two","label":"Heading two"},
+    {"type":"text","id":"heading_three","label":"Heading three"},
+    {"type":"text","id":"heading_four","label":"Heading four"},
+    {"type":"text","id":"heading_five","label":"Heading five"},
+    {"type":"text","id":"online_label","label":"Online link label","default":"View online"},
+    {"type":"image_picker","id":"download_image","label":"Shared PDF download image"},
+    {"type":"header","content":"Guide records"},
+    {"type":"paragraph","content":"Enter the existing guide data and PDF URLs exactly as they appear in the current table. Web URLs are optional. Set each order value to the existing row order."},
+    {"type":"range","id":"guide_1_order","label":"Guide 1 row order","min":1,"max":21,"step":1,"default":1},{"type":"text","id":"guide_1_title","label":"Guide 1 text"},{"type":"text","id":"guide_1_value_one","label":"Guide 1 column 2"},{"type":"text","id":"guide_1_value_two","label":"Guide 1 column 3"},{"type":"text","id":"guide_1_value_three","label":"Guide 1 column 4"},{"type":"url","id":"guide_1_pdf_url","label":"Guide 1 PDF URL"},{"type":"url","id":"guide_1_web_url","label":"Guide 1 web guide URL"},
+    {"type":"range","id":"guide_2_order","label":"Guide 2 row order","min":1,"max":21,"step":1,"default":2},{"type":"text","id":"guide_2_title","label":"Guide 2 text"},{"type":"text","id":"guide_2_value_one","label":"Guide 2 column 2"},{"type":"text","id":"guide_2_value_two","label":"Guide 2 column 3"},{"type":"text","id":"guide_2_value_three","label":"Guide 2 column 4"},{"type":"url","id":"guide_2_pdf_url","label":"Guide 2 PDF URL"},{"type":"url","id":"guide_2_web_url","label":"Guide 2 web guide URL"},
+    {"type":"range","id":"guide_3_order","label":"Guide 3 row order","min":1,"max":21,"step":1,"default":3},{"type":"text","id":"guide_3_title","label":"Guide 3 text"},{"type":"text","id":"guide_3_value_one","label":"Guide 3 column 2"},{"type":"text","id":"guide_3_value_two","label":"Guide 3 column 3"},{"type":"text","id":"guide_3_value_three","label":"Guide 3 column 4"},{"type":"url","id":"guide_3_pdf_url","label":"Guide 3 PDF URL"},{"type":"url","id":"guide_3_web_url","label":"Guide 3 web guide URL"},
+    {"type":"range","id":"guide_4_order","label":"Guide 4 row order","min":1,"max":21,"step":1,"default":4},{"type":"text","id":"guide_4_title","label":"Guide 4 text"},{"type":"text","id":"guide_4_value_one","label":"Guide 4 column 2"},{"type":"text","id":"guide_4_value_two","label":"Guide 4 column 3"},{"type":"text","id":"guide_4_value_three","label":"Guide 4 column 4"},{"type":"url","id":"guide_4_pdf_url","label":"Guide 4 PDF URL"},{"type":"url","id":"guide_4_web_url","label":"Guide 4 web guide URL"},
+    {"type":"range","id":"guide_5_order","label":"Guide 5 row order","min":1,"max":21,"step":1,"default":5},{"type":"text","id":"guide_5_title","label":"Guide 5 text"},{"type":"text","id":"guide_5_value_one","label":"Guide 5 column 2"},{"type":"text","id":"guide_5_value_two","label":"Guide 5 column 3"},{"type":"text","id":"guide_5_value_three","label":"Guide 5 column 4"},{"type":"url","id":"guide_5_pdf_url","label":"Guide 5 PDF URL"},{"type":"url","id":"guide_5_web_url","label":"Guide 5 web guide URL"},
+    {"type":"paragraph","content":"This block provides editable slots for 21 records. To avoid duplicating or fabricating content, copy the existing records, headings, PDF URLs, image, and order values from the original table before evaluating the preview."}
+  ],
+  "presets": [{"name":"Install guides preview"}]
+}
 {% endschema %}
