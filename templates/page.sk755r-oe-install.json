@@ -122,8 +122,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Prop the hood safely",
-            "body": "<p>Fold it back against the windshield and pad the contact points so you don’t scuff paint or glass.</p>",
+            "label": "Raise the hood",
+            "body": "",
             "image_1": "shopify://shop_images/step_1_dc0201c0-5003-4821-bf52-542824db8633.jpg"
           }
         },
@@ -131,9 +131,9 @@
           "type": "step",
           "settings": {
             "image_position": "right",
-            "header": "{{ page.metafields.custom.step.value }}",
+            "header": "{{ page.metafields.custom.step.value }}Secure the steering wheel.",
             "label": "{{ page.metafields.custom.instructions_step_2.value }}Disconnect the battery",
-            "body": "<p>Remove the air box and intake tube so you have room to work.<br/></p>",
+            "body": "<p>Use a ratchet strap, bungee, or a steering wheel holder. This keeps the wheel centered while the steering gear is removed.</p>",
             "image_1": "shopify://shop_images/step_2_a658a1f2-6454-4d9b-887e-65368f3a8dfc.jpg"
           }
         },
@@ -142,8 +142,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Remove the grille",
-            "body": "<p><strong>NOTE:</strong> Depending on your bumper/winch setup, you may need to remove the bumper or loosen the winch and tilt it forward to get the grille out.<br/></p>"
+            "label": "Jack up the front of the truck and remove the driver-side front tire.",
+            "body": ""
           }
         },
         "step_Ti9JPh": {
@@ -151,8 +151,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Lock the steering wheel",
-            "body": "<p>Center the wheel and hold it in place so it can’t turn. A ratchet strap around the spokes works well.<br/></p><p><strong>NOTE:</strong> This helps protect the clock spring and steering angle sensor from damage while the steering gear is disconnected.<br/></p>",
+            "label": "Remove and keep the inner fender well cover on the driver-side.",
+            "body": "",
             "image_1": "shopify://shop_images/step_4.jpg"
           }
         },
@@ -161,8 +161,8 @@
           "settings": {
             "image_position": "split",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Remove the serpentine belt",
-            "body": "<p>Put a 1/2” breaker bar into the square hole on the belt tensioner. Rotate it clockwise to unload the belt. Slip the belt off and toss it — you’ll install the new one later.<br/></p>",
+            "label": "Slide back and remove the plastic cover on the steering gear.",
+            "body": "",
             "image_1": "shopify://shop_images/step_5.jpg"
           }
         },
@@ -171,8 +171,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "6. Move the alternator aside",
-            "body": "<p>Remove the four alternator bracket bolts. Set the alternator up on the passenger side valve cover so it’s out of the way.<br/></p>",
+            "label": "Disconnect the two lines on top of the steering gear and drain the power steering fluid.",
+            "body": "<p><strong>NOTE:</strong> Disconnect the line going toward the firewall first, then the line closest to the radiator.</p>",
             "image_1": "shopify://shop_images/step_7.jpg"
           }
         },
@@ -181,8 +181,8 @@
           "settings": {
             "image_position": "split",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Remove the coolant reservoir",
-            "body": "<p>Position a drain pan or bucket beneath the coolant reservoir area to catch any coolant that may spill. Then disconnect the return line from the OE coolant reservoir to the radiator and lift the tank out. This opens up the front of the engine bay for hose routing.<br/></p>",
+            "label": "Disconnect the sway bar from the frame.",
+            "body": "",
             "image_1": "shopify://shop_images/step_7_15dab31c-b99a-42bd-a10d-08fdfc415bfc.jpg",
             "image_2": "shopify://shop_images/step_7a.jpg"
           }
@@ -192,8 +192,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Free the OE high pressure line from the frame",
-            "body": "<p>Looking down in the opening you just made, find the OE pump to gear high pressure hardline. It’s held to the front crossmember (under/behind the radiator) with two bolts. Remove those.<br/></p>",
+            "label": "Remove the drag link from the pitman arm.",
+            "body": "",
             "image_1": "shopify://shop_images/step_8_b94c2fd2-8047-4d2d-bf9d-7a9264266eaf.jpg"
           }
         },
@@ -202,8 +202,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Disconnect the hoses at the steering gear",
-            "body": "<p>The steering gear is located inside the driver-side frame rail near the tire. Position a drain pan or bucket underneath the gear before disconnecting any hoses. To help keep your driveway or shop floor clean, allow the power steering fluid to drain into the pan as you loosen the fittings.</p><p>Remove the pressure and return hoses from the steering gear and allow any remaining fluid to drain into the pan. Remove the protective caps from the PSC steering gear and install them on the OE steering gear to help prevent spills and contamination during removal and storage.<br/></p><p>NOTE: You’ll find the steering gear inside the frame by the driver-side tire. Even with the system drained, some fluid will remain in the hoses and gear, so keep the drain pan in place while disconnecting the lines.<br/><br/><br/></p>",
+            "label": "Disconnect the steering intermediate shaft from the steering gear.",
+            "body": "",
             "image_1": "shopify://shop_images/step_9_2304422d-d27b-41f7-acee-42797d98b151.jpg",
             "image_4": "shopify://shop_images/step_9a_ed59955f-7525-40cd-bbb9-018bc6c865bb.jpg"
           }
@@ -213,8 +213,9 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Unbolt the OE pump",
-            "body": "<p>The pump is on the passenger side of the engine, outside of the tensioner. Remove the pump mounting bolts and unplug the electrical connector on the pump mount. The pump will hang by the reservoir hose and the HP line.</p>"
+            "label": "Remove the steering gear from the truck and keep the OEM bolts.",
+            "body": "",
+            "image_1": "shopify://shop_images/step_11_4a7639c1-3f78-43e0-af0f-02fd2f98c004.jpg"
           }
         },
         "step_Y3Vxd7": {
@@ -222,9 +223,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Pull the pump and HP line together",
-            "body": "<p>Bring the pump up through the engine bay. Remove the reservoir to pump hose and keep that loose hose up high (cap or tie it near the radiator cap) to minimize mess. With the HP line still on the pump, snake the pump and line out together. Cap the open ports to control drips.</p>",
-            "image_1": "shopify://shop_images/step_11.jpg",
+            "label": "Pull the pitman arm off the OEM steering gear.",
+            "body": "",
             "image_2": "shopify://shop_images/step_11a.jpg"
           }
         },
@@ -233,8 +233,8 @@
           "settings": {
             "image_position": "left",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Cut and remove the OE return line (gear side)",
-            "body": "<p>There’s a metal return line from the steering gear to the reservoir. On the driver side, cut it just above the bend where it dives under the frame. Pull the gear side piece up and out of the bay. Have a drip pan underneath.<br/></p>",
+            "label": "Install the pitman arm onto the new PSC SG755R.",
+            "body": "<p>Set the pitman arm at 90 degrees in relation to the red index mark on the gear.</p>",
             "image_1": "shopify://shop_images/step_12.jpg",
             "image_2": "shopify://shop_images/step_12a.jpg"
           }
@@ -244,8 +244,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Remove the OE return line (reservoir side) and reservoir bracket",
-            "body": "<p>Rags and/or a drip pan are recommended here to catch any remaining fluid. Unfasten the remaining metal return line from the reservoir and remove it down through the bottom of the vehicle. Remove the bolt securing the OE reservoir bracket to the passenger side of the radiator support. Cut the zip tie near the radiator cap and remove the reservoir and hose assembly together.<br/><br/>This keeps the warning right up front, where installers will see it before pulling the line loose.<br/></p>",
+            "label": "Replace the O-rings on the steering lines with the new ones included with the SG755R.",
+            "body": "",
             "image_1": "shopify://shop_images/step_13.jpg"
           }
         },
@@ -254,8 +254,8 @@
           "settings": {
             "image_position": "split",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Disconnect steering linkage at the pitman",
-            "body": "<p>Separate the drag link’s tie rod end from the pitman arm. Unbolt the track bar at the frame and swing it down out of the way.<br/><br/></p>"
+            "label": "Replace the O-rings on the steering lines with the new ones included with the SG755R.",
+            "body": "<p><strong>NOTE:</strong> Crack all the fittings loose before mounting the gear—makes final tightening easier.</p>"
           }
         },
         "step_byGprp": {
@@ -263,8 +263,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Disconnect the steering shaft from the gear",
-            "body": "<p>Remove the pinch bolt. Use a small pry bar to gently slide the shaft off the gear input.</p>"
+            "label": "Reinstall the lines onto the top of the steering gear.",
+            "body": ""
           }
         },
         "step_rhGMA9": {
@@ -272,8 +272,8 @@
           "settings": {
             "image_position": "left",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Remove the OE steering gear (two person job)",
-            "body": "<p>From the fender well, remove the four gear bolts (save two to reuse). Have a helper support the gear from above as you remove the last bolts. Lift the gear up and out from the top.<br/></p><p><strong>NOTE: </strong>The OE gear is heavy. Get help — your back will thank you.<br/></p>",
+            "label": "Reconnect the steering intermediate shaft.",
+            "body": "",
             "image_1": "shopify://shop_images/step_9a_8abce564-7542-41d6-ac79-2b72c74d2c87.jpg"
           }
         },
@@ -282,18 +282,18 @@
           "settings": {
             "image_position": "right",
             "header": "",
-            "label": "Prep and mount the Big Bore XD gear",
-            "body": "<ul><li>Apply hydraulic thread sealant and install the SF11 return port adapter into the new gear.</li></ul><p>• &nbsp;Lower the gear into place from the top.</p><ul><li>Start all four gear bolts. Use the two PSC supplied M12 1.5 x 100 mm bolts where specified in the kit and reuse two OE bolts for the remaining holes.</li><li>Snug them evenly and torque to factory spec from the Jeep manual.&nbsp;</li></ul><p>Torque the steering gear mounting bolts in a cross-pattern to 70 ft-lb.<br/><br/><br/><br/></p>",
+            "label": "Reinstall the drag link onto the pitman arm.",
+            "body": "",
             "image_1": "shopify://shop_images/step_8_6bfa1e07-b640-488d-834a-d89394ede2a8.jpg"
           }
         },
         "step_e66zbV": {
           "type": "step",
           "settings": {
-            "image_position": "split",
+            "image_position": "left",
             "header": "STEP",
-            "label": "Install the pitman arm",
-            "body": "<p>Seat it on the sector shaft and torque the nut to <strong>220–240 ft-lbs</strong> with your 46 mm socket.</p>"
+            "label": "Reinstall the drag link onto the pitman arm.",
+            "body": ""
           }
         },
         "step_JLXbhr": {
@@ -301,8 +301,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Reconnect the steering shaft",
-            "body": "<p>Slide the shaft onto the gear input. Install the pinch bolt from the unthreaded side so it threads into the other side correctly. Torque the pinch bolt to the factory specification 36 ft-lbs.</p>",
+            "label": "Remove and discard the OEM steering damper.",
+            "body": "",
             "image_1": "shopify://shop_images/step_19_2b9dfc6a-0cce-4e41-935e-7c052440c01f.jpg",
             "image_2": "shopify://shop_images/step_20.jpg"
           }
@@ -312,8 +312,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Install the pump and bracket",
-            "body": "<p>Bolt the pump to the PSC bracket (use threadlocker). Then mount the pump/bracket assembly to the engine block where the OE pump lived (use threadlocker on these bolts as well).<br/></p><p><strong>Torque: 19 ft-lb</strong></p>",
+            "label": "Remove and discard four of the OEM front differential cover bolts.",
+            "body": "",
             "image_1": "shopify://shop_images/step_21.jpg"
           }
         },
@@ -322,8 +322,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Prep the reservoir",
-            "body": "<p>Before it goes in, snip the small plastic tab at a 45° as shown in the kit notes.<br/></p><p>Install the AN fittings into the reservoir IN (right side) and OUT left ports using hydraulic thread sealant.</p>",
+            "label": "Install the MB760 cylinder bracket using:",
+            "body": "<p>(4) 3/8 16 x 2” bolts + (4) 3/8” flat washers.</p>",
             "image_1": "shopify://shop_images/step_21_5f1704bb-c3f9-4ae7-8b7e-350bc4aa6608.jpg",
             "image_2": "shopify://shop_images/step_21a.jpg"
           }
@@ -333,8 +333,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Mount the reservoir",
-            "body": "<p>Bolt the reservoir to the bracket with the (2) 5/16”-18 x 5/8” bolts and 5/16” lock washers (use threadlocker). Rotate the assembly toward the headlight to leave room for the air box.<br/></p><p>Use the provided spacer and the OE bolt to mount the bracket to the frame. &nbsp; &nbsp;&nbsp;</p><p>Torque the reservoir bracket mounting bolt to<strong> 6-8 ft-lbs.</strong><br/>&nbsp; &nbsp;&nbsp;</p>",
+            "label": "On the bench, loosely install the SCRK6 rod ends onto the SC2200 cylinder.",
+            "body": "",
             "image_1": "shopify://shop_images/step_22.jpg"
           }
         },
@@ -343,8 +343,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "High pressure hose — pump to gear",
-            "body": "<p>Install HK2095 from the pump outlet to the gear pressure port. Tighten both ends.<br/><strong>Torque: 27 ft-lb</strong></p><p>Push the two fir tree zip ties into the factory holes in the front crossmember to secure the hose where the OE isolators were.</p><p><strong>NOTE:</strong> Use hydraulic thread sealant where applicable on the pump/adapter fittings.</p>"
+            "label": "Remove the steering wheel holder and turn the wheels all the way left.",
+            "body": ""
           }
         },
         "step_nKBbMJ": {
@@ -352,8 +352,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Low pressure OUT — pump to reservoir",
-            "body": "<p>Install HA-L154 from the pump OUT to the reservoir OUT port. Connect at the reservoir first, then the pump.<br/><br/><strong>NOTE: </strong>Use hydraulic thread sealant on the reservoir and pump fittings. Test fit the air box to help route the feed line and confirm adequate clearance around the reservoir before final assembly.<br/></p>",
+            "label": "Loosely mount the SC2200 cylinder to the MB760 bracket using the 5/8 18 x 2” bolt and locknut.",
+            "body": "<p><br/></p>",
             "image_1": "shopify://shop_images/step_24.jpg"
           }
         },
@@ -362,8 +362,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Return from gear — route to cooler",
-            "body": "<ul><li>Loosely install HA-L117 into the gear return port (port closest to the input shaft) with the 90° end at the gear.</li><li>Route under the high pressure line, next to the radiator and condenser, and pass under the rubber condenser seal on the driver side. Reinstall the seal after routing.</li><li>Loosely install HA-L155 to the reservoir IN with the 90° fitting. Route it under the radiator to the front — this will connect to the cooler outlet.<br/></li></ul>"
+            "label": "Loosely install the TRCL1.75 clamp onto the tie rod and attach it to the other end of the cylinder.",
+            "body": "<p>With the wheels fully left, the cylinder will be completely collapsed during this step.</p>"
           }
         },
         "step_ChexTP": {
@@ -371,8 +371,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Assemble the cooler on the bench",
-            "body": "<ul><li>Install the fittings and plugs in the C212S cooler. Use O-rings on the AN side at the cooler and lubricate the O-rings with clean oil before installation.</li><li>Fitting layout: one AN fitting top-left, one AN fitting bottom right.</li><li>Bolt the cooler to the 16.302 bracket using (2) M6 T-slot nuts and (2) M6 x 12 BHCS bolts. Mount the cooler in the bottom holes of the bracket and center it.</li></ul>"
+            "label": "Tighten the bolts on both the TRCL1.75 clamp and the MB760 bracket.",
+            "body": ""
           }
         },
         "step_qdURgr": {
@@ -380,8 +380,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Mount the cooler and aim the fittings",
-            "body": "<ul><li>Loosely install both 45° fittings on the cooler/bracket assembly.</li><li>Fasten the bracket assembly to the core support using (4) FSHST 1/4” × 1.0 self-tapping screws.</li><li>The cooler bracket will float above the lower brace when installed. This is normal and will not contact the brace.<br/><br/><br/></li></ul>",
+            "label": "Install the HK2065 hose kit.",
+            "body": "<p><strong>Longer hose:&nbsp;</strong></p><ul><li>45° fitting → gear port closest to the grille</li><li>90° fitting → driver-side cylinder port</li></ul><p><strong>Shorter hose:&nbsp;</strong></p><ul><li>45° fitting → gear port closest to the firewall</li><li>90° fitting → passenger-side cylinder port<br/></li></ul><p><strong>NOTE:</strong> Install the 45° fittings first — it makes routing easier.<br/></p>",
             "image_1": "shopify://shop_images/step_27.jpg",
             "image_2": "shopify://shop_images/step_27a.jpg"
           }
@@ -391,18 +391,18 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Tighten everything up",
-            "body": "<p>Go back and tighten all hoses and fittings now that routing is set.<br/></p><p><strong>NOTE: </strong>Don’t over-tighten aluminum fittings. Excessive torque can crack the fittings and cause leaks. Do not exceed 20 ft-lbs. Snug and sealed is the goal.<br/></p>",
+            "label": "Tighten all fittings.",
+            "body": "",
             "image_1": "shopify://shop_images/step_28.jpg"
           }
         },
         "step_6mVtrQ": {
           "type": "step",
           "settings": {
-            "image_position": "split",
+            "image_position": "left",
             "header": "STEP",
-            "label": "Install the SR-VT and route the vent",
-            "body": "<ul><li>Mount the SR-VT JK Anti Splash Valve on the driver side of the radiator near the reservoir.</li><li>Use the No Slip Barrel Nut (FSNB) and the 1/4” 20 x 1 1/4” bolt to secure it.</li><li>Route the reservoir vent tube under the top plastic cover across the radiator and into the SR-VT.</li></ul>"
+            "label": "Reinstall the plastic cover for the steering intermediate shaft.",
+            "body": ""
           }
         },
         "step_WeXqTa": {
@@ -410,8 +410,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Install the new belt and alternator",
-            "body": "<ul><li>Lay the BT60905 (90.5”) belt in place but leave it off the power steering pump pulley for now.</li><li>Reinstall the alternator with the four OE bolts.</li><li>Slip the belt over the alternator pulley.</li><li>Use the breaker bar on the tensioner (clockwise) and finish routing the belt onto the pump pulley.</li></ul><p><strong>NOTE:</strong> Double check the belt path: ribbed side to ribbed pulleys, smooth side to smooth pulleys.<br/>Installing a PSC Cylinder Assist® kit too? Do that now using the CAK guide, then come back here to finish up.<br/></p>",
+            "label": "Reinstall the inner fenderwell cover.",
+            "body": "",
             "image_1": "shopify://shop_images/step_4_3f1b3c9e-c864-40dd-a020-bd7aba846737.jpg"
           }
         },
@@ -420,8 +420,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Reinstall Front-End Components & Reconnect Power",
-            "body": "<ul><li>Reinstall the track bar at the frame. With the wheels pointed straight ahead, adjust the drag link end until it aligns with the pitman arm. Minor adjustments may be required to center the steering wheel after the initial test drive.</li><li>Reinstall the grille, running lights, coolant reservoir, air box, and intake tube (reverse of removal).</li><li>Reconnect the battery.<br/></li></ul>"
+            "label": "Reinstall the tire.",
+            "body": "<p><br/></p>"
           }
         }
       },
