@@ -93,7 +93,7 @@
           "type": "kit_category",
           "settings": {
             "header": "Tools needed",
-            "body": "<ul><li>46 mm Socket</li><li>1/4” Allen Key</li><li>11/16” Wrench (for all -6 AN fittings)</li></ul>"
+            "body": "<ul><li>46 mm Socket</li><li>1/4” Allen Key</li><li>11/16” Wrench (for all -6 AN fittings)</li><li>Pitman Arm Puller</li><li>Zip Ties</li><li>Thread Sealant (recommended)</li></ul><p></p><p><strong>NOTE:</strong> Standard metric and SAE socket and wrench sets are also required for this installation<br/></p>"
           }
         },
         "step_K6k3PQ": {
@@ -101,9 +101,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Raise the hood",
-            "body": "",
-            "image_1": "shopify://shop_images/step_1_dc0201c0-5003-4821-bf52-542824db8633.jpg"
+            "label": "",
+            "body": "<p>Secure the steering wheel so it doesn’t spin. Use a bungie cord, strap or steering wheel holder to tie it to the seat frame.</p>"
           }
         },
         "step_p4UDTU": {
@@ -111,9 +110,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}Secure the steering wheel.",
-            "label": "{{ page.metafields.custom.instructions_step_2.value }}Disconnect the battery",
-            "body": "<p>Use a ratchet strap, bungee, or a steering wheel holder. This keeps the wheel centered while the steering gear is removed.</p>",
-            "image_1": "shopify://shop_images/step_2_a658a1f2-6454-4d9b-887e-65368f3a8dfc.jpg"
+            "label": "{{ page.metafields.custom.instructions_step_2.value }}",
+            "body": "<p>Lift the front of the vehicle and support it securely with appropriately rated jack stands. Remove the driver’s side front tire</p>"
           }
         },
         "step_mPKCht": {
@@ -121,8 +119,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Jack up the front of the truck and remove the driver-side front tire.",
-            "body": ""
+            "label": "",
+            "body": "<p>Raise the hood for easy access.</p>"
           }
         },
         "step_Ti9JPh": {
@@ -130,9 +128,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Remove and keep the inner fender well cover on the driver-side.",
-            "body": "",
-            "image_1": "shopify://shop_images/step_4.jpg"
+            "label": "",
+            "body": "<p>Take off any aftermarket stabilizer on the tie rod (skip to Step 5 if you don’t have one).<br/></p>"
           }
         },
         "step_g4dyXM": {
@@ -140,9 +137,8 @@
           "settings": {
             "image_position": "split",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Slide back and remove the plastic cover on the steering gear.",
-            "body": "",
-            "image_1": "shopify://shop_images/step_5.jpg"
+            "label": "",
+            "body": "<p>Disconnect the two power steering lines on top of the steering gear (18 mm wrench).</p>"
           }
         },
         "step_xkAxXJ": {
@@ -150,9 +146,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Disconnect the two lines on top of the steering gear and drain the power steering fluid.",
-            "body": "<p><strong>NOTE:</strong> Disconnect the line going toward the firewall first, then the line closest to the radiator.</p>",
-            "image_1": "shopify://shop_images/step_7.jpg"
+            "label": "",
+            "body": "<p>Drain the power steering fluid.</p>"
           }
         },
         "step_Mw8NCM": {
@@ -160,10 +155,8 @@
           "settings": {
             "image_position": "split",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Disconnect the sway bar from the frame.",
-            "body": "",
-            "image_1": "shopify://shop_images/step_7_15dab31c-b99a-42bd-a10d-08fdfc415bfc.jpg",
-            "image_2": "shopify://shop_images/step_7a.jpg"
+            "label": "",
+            "body": "<p>Disconnect the intermediate shaft from the steering gear (10 mm socket).</p>"
           }
         },
         "step_V3gA8w": {
@@ -171,9 +164,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Remove the drag link from the pitman arm.",
-            "body": "",
-            "image_1": "shopify://shop_images/step_8_b94c2fd2-8047-4d2d-bf9d-7a9264266eaf.jpg"
+            "label": "",
+            "body": "<p>Remove the cotter pin and castle nut from the drag link (24 mm wrench).</p>"
           }
         },
         "step_ffDf7T": {
@@ -181,10 +173,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Disconnect the steering intermediate shaft from the steering gear.",
-            "body": "",
-            "image_1": "shopify://shop_images/step_9_2304422d-d27b-41f7-acee-42797d98b151.jpg",
-            "image_4": "shopify://shop_images/step_9a_ed59955f-7525-40cd-bbb9-018bc6c865bb.jpg"
+            "label": "",
+            "body": "<p>Remove two of the three bolts holding the steering gear (30 mm socket). Have a helper ready before loosening the last bolt.</p>"
           }
         },
         "step_qHpddh": {
@@ -192,9 +182,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Remove the steering gear from the truck and keep the OEM bolts.",
-            "body": "",
-            "image_1": "shopify://shop_images/step_11_4a7639c1-3f78-43e0-af0f-02fd2f98c004.jpg"
+            "label": "",
+            "body": "<p>Pull out the old steering gear.</p>"
           }
         },
         "step_Y3Vxd7": {
@@ -461,7 +450,7 @@
         "part_numbers": "<p>SK756</p>",
         "toc_title": "TABLE OF CONTENTS",
         "before_title": "Before You Start",
-        "before_body": "<p>This kit upgrades your factory steering with PSC’s Dynamic Damping Stabilizer (DDS) for better control and smoother handling.</p><p><br/>You can do this in a home garage if you’re comfortable with basic tools. If you’re not sure, have a pro help out. Important: If you’re installing the steering gear, grab a friend—it weighs over 50 lbs and is awkward to handle alone.</p><p><br/><strong>Warranty Tip:</strong> The kit must be installed as a complete system using the cooler, pump, gear, and hoses we provide.</p>",
+        "before_body": "<p>This kit upgrades your factory steering with PSC’s Dynamic Damping Stabilizer (DDS) for better control and smoother handling.</p><p><br/>You can do this in a home garage if you’re comfortable with basic tools. If you’re not sure, have a pro help out. Important: If you’re installing the steering gear, grab a friend—it weighs over 50 lbs and is awkward to handle alone.</p><p><br/><strong>Warranty Tip:</strong> The kit must be installed as a complete system using the cooler, pump, gear, and hoses we provide.</p><p>&nbsp;</p><p></p><h3>Safety & Prep</h3><ul><li>Secure the steering wheel so it doesn’t spin. Use a bungie cord or strap to tie it to the seat frame.</li><li>Lift the front end and remove the driver’s side front tire.</li><li>Raise the hood for easy access.</li></ul>",
         "kit_title": "What’s in the Kit",
         "install_title": "Installation",
         "custom_section_title": "Bleeding Procedure",
