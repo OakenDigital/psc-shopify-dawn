@@ -101,7 +101,7 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "",
+            "label": "Remove Old Parts:",
             "body": "<p>Secure the steering wheel so it doesn’t spin. Use a bungie cord, strap or steering wheel holder to tie it to the seat frame.</p>"
           }
         },
@@ -191,8 +191,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "",
-            "body": "<p>Yes, you’re still okay running Mopar EHPS fluid.<br/><br/></p>"
+            "label": "Swap Pitman Arm:",
+            "body": "<p>On a bench, remove the pitman arm from the old steering gear using a 46 mm socket and puller.</p>"
           }
         },
         "step_kNUzab": {
@@ -209,9 +209,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Replace the O-rings on the steering lines with the new ones included with the SG755R.",
-            "body": "",
-            "image_1": "shopify://shop_images/step_13.jpg"
+            "label": "Install New Steering Gear:",
+            "body": "<p>Loosen the caps on the SG756R. Note driver and passenger lines.&nbsp;<br/></p>"
           }
         },
         "step_cHqj7f": {
@@ -219,8 +218,8 @@
           "settings": {
             "image_position": "split",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Replace the O-rings on the steering lines with the new ones included with the SG755R.",
-            "body": "<p><strong>NOTE:</strong> Crack all the fittings loose before mounting the gear—makes final tightening easier.</p>"
+            "label": "",
+            "body": "<p>Replace O-rings on the steering gear liner with the ones provided.<br/></p>"
           }
         },
         "step_byGprp": {
@@ -228,8 +227,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Reinstall the lines onto the top of the steering gear.",
-            "body": ""
+            "label": "",
+            "body": "<p>Mount the SG756R using the original bolts. Torque to 150 ft-lbs.<br/></p>"
           }
         },
         "step_rhGMA9": {
@@ -237,9 +236,8 @@
           "settings": {
             "image_position": "left",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Reconnect the steering intermediate shaft.",
-            "body": "",
-            "image_1": "shopify://shop_images/step_9a_8abce564-7542-41d6-ac79-2b72c74d2c87.jpg"
+            "label": "",
+            "body": "<p>Mount the SG756R using the original bolts. Torque to 150 ft-lbs.<br/></p>"
           }
         },
         "step_CeQMB4": {
@@ -247,9 +245,8 @@
           "settings": {
             "image_position": "right",
             "header": "",
-            "label": "Reinstall the drag link onto the pitman arm.",
-            "body": "",
-            "image_1": "shopify://shop_images/step_8_6bfa1e07-b640-488d-834a-d89394ede2a8.jpg"
+            "label": "",
+            "body": "<p>Reattach the drag link (don’t put the cotter pin in yet).</p>"
           }
         },
         "step_e66zbV": {
@@ -257,8 +254,8 @@
           "settings": {
             "image_position": "left",
             "header": "STEP",
-            "label": "Reinstall the drag link onto the pitman arm.",
-            "body": ""
+            "label": "Mount MBK100 & Hoses:",
+            "body": "<p>Install fittings on MBK100 (O-ring side goes to MBK100). Use the provided hydraulic thread sealant.</p><p><br/><strong>NOTE</strong>: Be sure to install the O-ring side of the fitting to the MBK100.<br/></p>"
           }
         },
         "step_JLXbhr": {
@@ -266,10 +263,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Remove and discard the OEM steering damper.",
-            "body": "",
-            "image_1": "shopify://shop_images/step_19_2b9dfc6a-0cce-4e41-935e-7c052440c01f.jpg",
-            "image_2": "shopify://shop_images/step_20.jpg"
+            "label": "",
+            "body": "<p>Loosely install the MBK100 using the hole in the cross support under the engine on the passenger side. Use one 3/8”‑16 x 2” bolt with flat washers and a lock nut. Don’t tighten it down yet — just get it started using the passenger‑side hole in the cross support.<br/></p>"
           }
         },
         "step_LkCjG4": {
@@ -277,9 +272,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Remove and discard four of the OEM front differential cover bolts.",
-            "body": "",
-            "image_1": "shopify://shop_images/step_21.jpg"
+            "label": "",
+            "body": "<p>Loosely install the HA‑H3000MG‑D. The 90° fitting goes to the steering gear port closest to the engine, and the 45° fitting connects to the top port of the MBK100. Use the supplied hydraulic thread sealant.<br/></p>"
           }
         },
         "step_ffttWE": {
@@ -287,10 +281,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Install the MB760 cylinder bracket using:",
-            "body": "<p>(4) 3/8 16 x 2” bolts + (4) 3/8” flat washers.</p>",
-            "image_1": "shopify://shop_images/step_21_5f1704bb-c3f9-4ae7-8b7e-350bc4aa6608.jpg",
-            "image_2": "shopify://shop_images/step_21a.jpg"
+            "label": "",
+            "body": "<p>Loosely install the HA‑H300MG‑P. The 90° fitting goes to the steering gear port closest to the frame, and the 45° fitting connects to the bottom port of the MBK100. Use the supplied hydraulic thread sealant.<br/></p>"
           }
         },
         "step_yULP3U": {
@@ -298,9 +290,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "On the bench, loosely install the SCRK6 rod ends onto the SC2200 cylinder.",
-            "body": "",
-            "image_1": "shopify://shop_images/step_22.jpg"
+            "label": "",
+            "body": "<p>Rotate any hose clamps so they’re not touching the lines going to the MBK100. Once everything is aligned, secure the lines together with zip ties.<br/></p>"
           }
         },
         "step_DyBY77": {
