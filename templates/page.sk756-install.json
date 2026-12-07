@@ -308,9 +308,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Loosely mount the SC2200 cylinder to the MB760 bracket using the 5/8 18 x 2” bolt and locknut.",
-            "body": "<p><br/></p>",
-            "image_1": "shopify://shop_images/step_24.jpg"
+            "label": "Install Stabilizer & Brackets:",
+            "body": "<p>Remove and discard the seven front differential cover bolts shown.</p><p><strong>NOTE:</strong> Removing these bolts may break the seal on the differential cover. If the seal is broken, pull the cover and reseal it with RTV silicone gasket maker.</p>"
           }
         },
         "step_3EYLAz": {
@@ -318,8 +317,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Loosely install the TRCL1.75 clamp onto the tie rod and attach it to the other end of the cylinder.",
-            "body": "<p>With the wheels fully left, the cylinder will be completely collapsed during this step.</p>"
+            "label": "",
+            "body": ""
           }
         },
         "step_ChexTP": {
