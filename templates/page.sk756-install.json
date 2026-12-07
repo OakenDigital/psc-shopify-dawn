@@ -299,8 +299,8 @@
           "settings": {
             "image_position": "right",
             "header": "STEP",
-            "label": "Remove the steering wheel holder and turn the wheels all the way left.",
-            "body": ""
+            "label": "",
+            "body": "<p>Install the steering intermediate shaft onto the SG756R steering gear. Use the alignment marks on both the steering gear and the shaft to make sure the gear is centered.</p>"
           }
         },
         "step_nKBbMJ": {
