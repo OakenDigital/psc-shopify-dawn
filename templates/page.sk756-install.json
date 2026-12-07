@@ -191,9 +191,8 @@
           "settings": {
             "image_position": "right",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Pull the pitman arm off the OEM steering gear.",
-            "body": "",
-            "image_2": "shopify://shop_images/step_11a.jpg"
+            "label": "",
+            "body": "<p>Yes, you’re still okay running Mopar EHPS fluid.<br/><br/></p>"
           }
         },
         "step_kNUzab": {
@@ -201,10 +200,8 @@
           "settings": {
             "image_position": "left",
             "header": "{{ page.metafields.custom.step.value }}",
-            "label": "Install the pitman arm onto the new PSC SG755R.",
-            "body": "<p>Set the pitman arm at 90 degrees in relation to the red index mark on the gear.</p>",
-            "image_1": "shopify://shop_images/step_12.jpg",
-            "image_2": "shopify://shop_images/step_12a.jpg"
+            "label": "Install the pitman arm on the new SG756R steering gear. Torque the nut to 240 ft-lbs.",
+            "body": "<p><strong>NOTE: </strong>When installing the pitman arm, make sure it is installed in the same orientation as it was removed from the OEM steering gear.</p><p><br/>Align the red reference marks on both the input shaft and the sector shaft before tightening.</p>"
           }
         },
         "step_8XM3YY": {
