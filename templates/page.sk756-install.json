@@ -72,49 +72,28 @@
           "type": "kit_category",
           "settings": {
             "header": "Steering Gear",
-            "body": "<p>SG755R</p>"
+            "body": "<p>SG756R</p>"
           }
         },
         "kit_category_YcM36D": {
           "type": "kit_category",
           "settings": {
-            "header": "Cylinder Assist Heim Kit",
-            "body": "<p>SCRK6</p>"
+            "header": "Cylinder Assist® Manifold Block",
+            "body": "<p>MBK100</p>"
           }
         },
         "kit_category_RYU3V8": {
           "type": "kit_category",
           "settings": {
-            "header": "Cylinder Assist Hose Kit",
-            "body": "<p>HK2065</p>"
+            "header": "Dana 60 DDS  Axle Kit",
+            "body": "<p>CAK756&nbsp;</p>"
           }
         },
-        "kit_category_wpxXLx": {
+        "kit_category_AVpmVK": {
           "type": "kit_category",
           "settings": {
-            "header": "Steering Cylinder",
-            "body": "<p>SC2200&nbsp;</p>"
-          }
-        },
-        "kit_category_LiHprN": {
-          "type": "kit_category",
-          "settings": {
-            "header": "Tie Rod Mounting Clamp",
-            "body": "<p>TRCL1.75&nbsp;</p>"
-          }
-        },
-        "kit_category_QeiBJ8": {
-          "type": "kit_category",
-          "settings": {
-            "header": "Fluid",
-            "body": "<p>&nbsp;— PSC 715 Steering Fluid 4 qts<br/></p>"
-          }
-        },
-        "kit_category_9MgN3U": {
-          "type": "kit_category",
-          "settings": {
-            "header": "Tools Needed",
-            "body": "<p><strong>Hand Tools</strong></p><ul><li>Full metric socket set</li><li>Ratchet with short and long extensions</li><li>Wrenches for power steering line fittings</li><li>Torx bits (for inner fender hardware)</li><li>Flathead screwdriver or trim tool (for clips and covers)</li></ul><p><strong>Specialty Tools</strong></p><ul><li>46 mm socket (for pitman arm nut when replacing the steering gear)</li><li>Torque wrench capable of 220–240 ft-lbs</li><li>Pitman arm puller</li><li>Ratchet strap, bungee, or steering wheel holding tool (to keep the wheel centered)</li></ul><p><strong>Front End / Suspension Tools</strong></p><ul><li>5/8” wrench or socket (for cylinder bracket hardware)</li><li>Tie rod clamp hardware tools (matching TRCL1.75 fasteners)</li></ul><p><strong>Fluid & Draining Supplies</strong></p><ul><li>Drain pan for old power steering fluid</li><li>Shop towels/rags</li></ul><p><strong>Helpful but Optional</strong></p><ul><li>Impact gun (speeds up larger fasteners)</li><li>Panel clip pliers (inner fender comes out easier)</li><li>Small pry tool for accessing the steering intermediate shaft cover</li></ul>"
+            "header": "Tools needed",
+            "body": "<ul><li>46 mm Socket</li><li>1/4” Allen Key</li><li>11/16” Wrench (for all -6 AN fittings)</li></ul>"
           }
         },
         "step_K6k3PQ": {
@@ -435,10 +414,7 @@
         "kit_category_JbpLyq",
         "kit_category_YcM36D",
         "kit_category_RYU3V8",
-        "kit_category_wpxXLx",
-        "kit_category_LiHprN",
-        "kit_category_QeiBJ8",
-        "kit_category_9MgN3U",
+        "kit_category_AVpmVK",
         "step_K6k3PQ",
         "step_p4UDTU",
         "step_mPKCht",
@@ -477,15 +453,15 @@
         "logo_width": 300,
         "logo_width_mobile": 100,
         "accent_color": "#cc0000",
-        "kit_image": "shopify://shop_images/SK755-OE.png",
+        "kit_image": "shopify://shop_images/SK756.png",
         "guide_category": "INSTALLATION GUIDE",
-        "product_title": "{{ page.metafields.custom.instruction_title.value }}BIG BORE XD® Cylinder Assist® Kit",
-        "product_application": "{{ page.metafields.custom.instructions_vehicle.value }}Ford F-250 / F-350 Super Duty",
-        "product_year": "{{ page.metafields.custom.instructions_year.value }}2011–2022",
-        "part_numbers": "<p>SK755-OE</p>",
+        "product_title": "{{ page.metafields.custom.instruction_title.value }}Big Bore XD® Steering System",
+        "product_application": "{{ page.metafields.custom.instructions_vehicle.value }}Ford F450/550 Super Duty 4WD",
+        "product_year": "{{ page.metafields.custom.instructions_year.value }}2018–2025",
+        "part_numbers": "<p>SK756</p>",
         "toc_title": "TABLE OF CONTENTS",
         "before_title": "Before You Start",
-        "before_body": "<p>You can install this kit in a home garage. But if you’re unsure about any part of the job, it’s always better to let a professional handle it.<br/>If you’re swapping in the Big Bore XD® Steering Gear at the same time, having a second person helps a lot. The gear weighs about 50 lbs, and lining up the bolts while holding it in place is tough to do alone.<br/>For gear replacement, you’ll need a 46 mm socket and a torque wrench capable of 220–240 ft lbs for the pitman arm nut. Other than that, basic hand tools cover the rest.<br/>For warranty coverage, the kit must be installed as a complete PSC system using the supplied parts.<br/>Every truck is a little different, so your install may not match this guide line for line.</p><p></p><h2>What This Kit Does</h2><p>When your Super Duty is running oversized tires, towing heavy, or working hard, the factory steering just isn’t built for the load. The PSC BIG BORE XD Cylinder Assist Kit upgrades the entire steering system with stronger components engineered to deliver more control, more authority, and less driver effort.<br/>This kit combines PSC’s XD Cylinder Assist Steering Gear, a bolt‑on cylinder assist axle mount kit, and PSC 715 high‑performance fluid, along with all hoses, brackets, and hardware. Everything works together as a complete system to reduce steering strain, improve handling, and keep your truck pointed where you want it—no hunting for parts or guesswork required</p>",
+        "before_body": "<p>This kit upgrades your factory steering with PSC’s Dynamic Damping Stabilizer (DDS) for better control and smoother handling.</p><p><br/>You can do this in a home garage if you’re comfortable with basic tools. If you’re not sure, have a pro help out. Important: If you’re installing the steering gear, grab a friend—it weighs over 50 lbs and is awkward to handle alone.</p><p><br/><strong>Warranty Tip:</strong> The kit must be installed as a complete system using the cooler, pump, gear, and hoses we provide.</p>",
         "kit_title": "What’s in the Kit",
         "install_title": "Installation",
         "custom_section_title": "Bleeding Procedure",
