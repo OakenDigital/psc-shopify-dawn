@@ -1,6 +1,166 @@
+{% doc %}
+  @prompt
+    Create a mobile-friendly cylinder-selection guide for Double-Ended Full Hydraulic Steering Cylinders & Kits, product gid://shopify/Product/7617188266089, shown only on that product page. Match the existing PSC Dawn theme. Preserve the existing product form, all variants, inventory, pricing, images, and description. Use the actual product variant data to let buyers narrow available options by bore and stroke where those specifications are explicitly present. Do not infer specifications from ambiguous titles. Include tire size and intended terrain/use inputs, but do not turn them into sizing recommendations without merchant-provided, verified PSC sizing data. Where verified mapping is absent, explain that PSC must confirm sizing and do not auto-select a purchasable variant. Add a concise responsive reference table or stacked mobile cards for bore, stroke, tire-size applicability, kit contents, and pump/cooler/steering-valve considerations. Populate factual entries only from explicit product data or verified PSC technical resources available to the generator; otherwise leave merchant-editable entries unset and hide incomplete rows from shoppers. Do not invent kit completeness, pump flow/pressure requirements, street-use suitability, installation links, or fitment guarantees. Provide merchant-editable settings for approved sizing mappings, supporting-component notes, and verified installation-resource link pickers. Show a concise note that final cylinder travel and system compatibility need confirmation for the vehicle. Use accessible labeled controls and readable touch-friendly layouts. Do not change the existing variant picker or add-to-cart behavior.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% if product.id == 7617188266089 %}
+  {% style %}
+    .psc-cylinder-guide-{{ ai_gen_id }} {
+      display: block;
+      width: {{ block.settings.desktop_width_percent }}%;
+      max-width: 100%;
+      margin: 24px 0;
+      padding: 20px;
+      color: #121212;
+      background: #ffffff;
+      border: 1px solid rgba(18, 18, 18, 0.18);
+      font-family: inherit;
+    }
+    .psc-cylinder-guide-{{ ai_gen_id }} h2,
+    .psc-cylinder-guide-{{ ai_gen_id }} h3,
+    .psc-cylinder-guide-{{ ai_gen_id }} p { margin-top: 0; }
+    .psc-cylinder-guide-{{ ai_gen_id }} h2 { font-size: 1.6rem; margin-bottom: 8px; }
+    .psc-cylinder-guide-{{ ai_gen_id }} h3 { font-size: 1.15rem; margin-bottom: 8px; }
+    .psc-cylinder-guide-{{ ai_gen_id }}__intro { margin-bottom: 18px; }
+    .psc-cylinder-guide-{{ ai_gen_id }}__filters,
+    .psc-cylinder-guide-{{ ai_gen_id }}__reference { padding: 16px; border: 1px solid rgba(18,18,18,.18); margin-top: 16px; }
+    .psc-cylinder-guide-{{ ai_gen_id }}__filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .psc-cylinder-guide-{{ ai_gen_id }} label { display: block; font-weight: 600; margin-bottom: 6px; }
+    .psc-cylinder-guide-{{ ai_gen_id }} select,
+    .psc-cylinder-guide-{{ ai_gen_id }} input { box-sizing: border-box; width: 100%; min-height: 48px; padding: 10px 12px; border: 1px solid #555; border-radius: 0; background: #fff; color: #121212; font: inherit; }
+    .psc-cylinder-guide-{{ ai_gen_id }} select:focus,
+    .psc-cylinder-guide-{{ ai_gen_id }} input:focus { outline: 3px solid #d6001c; outline-offset: 2px; }
+    .psc-cylinder-guide-{{ ai_gen_id }}__result { grid-column: 1 / -1; padding: 12px; background: #f3f3f3; }
+    .psc-cylinder-guide-{{ ai_gen_id }}__table { width: 100%; border-collapse: collapse; }
+    .psc-cylinder-guide-{{ ai_gen_id }}__table th,
+    .psc-cylinder-guide-{{ ai_gen_id }}__table td { padding: 10px 8px; border-bottom: 1px solid #d5d5d5; text-align: left; vertical-align: top; }
+    .psc-cylinder-guide-{{ ai_gen_id }}__table th { font-weight: 700; }
+    .psc-cylinder-guide-{{ ai_gen_id }}__note { margin: 16px 0 0; font-weight: 600; }
+    .psc-cylinder-guide-{{ ai_gen_id }}__links a { display: inline-block; margin: 8px 12px 0 0; color: #121212; text-decoration: underline; text-underline-offset: 3px; }
+    .psc-cylinder-guide-{{ ai_gen_id }} [hidden] { display: none !important; }
+    @media screen and (max-width: 749px) {
+      .psc-cylinder-guide-{{ ai_gen_id }} { padding: 16px; }
+      .psc-cylinder-guide-{{ ai_gen_id }}__filters { grid-template-columns: 1fr; }
+      .psc-cylinder-guide-{{ ai_gen_id }}__result { grid-column: auto; }
+      .psc-cylinder-guide-{{ ai_gen_id }}__table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+      .psc-cylinder-guide-{{ ai_gen_id }}__table,
+      .psc-cylinder-guide-{{ ai_gen_id }}__table tbody,
+      .psc-cylinder-guide-{{ ai_gen_id }}__table tr,
+      .psc-cylinder-guide-{{ ai_gen_id }}__table td { display: block; width: 100%; box-sizing: border-box; }
+      .psc-cylinder-guide-{{ ai_gen_id }}__table tr { padding: 8px 0; border-bottom: 1px solid #d5d5d5; }
+      .psc-cylinder-guide-{{ ai_gen_id }}__table td { border: 0; padding: 4px 0; }
+      .psc-cylinder-guide-{{ ai_gen_id }}__table td:before { content: attr(data-label) ': '; font-weight: 700; }
+    }
+  {% endstyle %}
+
+  <psc-cylinder-guide-{{ ai_gen_id }} class="psc-cylinder-guide-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+    <h2>{{ block.settings.heading | escape }}</h2>
+    {% if block.settings.intro != blank %}<div class="psc-cylinder-guide-{{ ai_gen_id }}__intro">{{ block.settings.intro }}</div>{% endif %}
+    <div class="psc-cylinder-guide-{{ ai_gen_id }}__filters">
+      <div>
+        <label for="psc-bore-{{ ai_gen_id }}">Bore</label>
+        <select id="psc-bore-{{ ai_gen_id }}" data-filter="bore"><option value="">Any bore</option>
+          {% assign bore_values = '' %}
+          {% for variant in product.variants %}
+            {% assign bore_value = '' %}
+            {% for option in variant.options %}
+              {% assign option_lower = option | downcase %}
+              {% if option_lower contains 'bore' %}{% assign bore_value = option %}{% endif %}
+            {% endfor %}
+            {% if bore_value == blank %}
+              {% for option in variant.options %}
+                {% assign option_lower = option | downcase %}
+                {% if option_lower contains 'in' or option_lower contains 'inch' %}{% assign bore_value = option %}{% endif %}
+              {% endfor %}
+            {% endif %}
+            {% if bore_value != blank %}
+              {% assign bore_token = '|' | append: bore_value | append: '|' %}
+              {% unless bore_values contains bore_token %}{% assign bore_values = bore_values | append: bore_token %}<option value="{{ bore_value | escape }}">{{ bore_value | escape }}</option>{% endunless %}
+            {% endif %}
+          {% endfor %}
+        </select>
+      </div>
+      <div>
+        <label for="psc-stroke-{{ ai_gen_id }}">Stroke</label>
+        <select id="psc-stroke-{{ ai_gen_id }}" data-filter="stroke"><option value="">Any stroke</option>
+          {% assign stroke_values = '' %}
+          {% for variant in product.variants %}
+            {% assign stroke_value = '' %}
+            {% for option in variant.options %}
+              {% assign option_lower = option | downcase %}
+              {% if option_lower contains 'stroke' %}{% assign stroke_value = option %}{% endif %}
+            {% endfor %}
+            {% if stroke_value != blank %}
+              {% assign stroke_token = '|' | append: stroke_value | append: '|' %}
+              {% unless stroke_values contains stroke_token %}{% assign stroke_values = stroke_values | append: stroke_token %}<option value="{{ stroke_value | escape }}">{{ stroke_value | escape }}</option>{% endunless %}
+            {% endif %}
+          {% endfor %}
+        </select>
+      </div>
+      <div>
+        <label for="psc-tire-{{ ai_gen_id }}">Tire size</label>
+        <input id="psc-tire-{{ ai_gen_id }}" type="text" placeholder="Enter tire size">
+      </div>
+      <div>
+        <label for="psc-use-{{ ai_gen_id }}">Intended terrain or use</label>
+        <select id="psc-use-{{ ai_gen_id }}"><option value="">Select intended use</option><option>Off-road</option><option>Competition</option><option>Other</option></select>
+      </div>
+      <div class="psc-cylinder-guide-{{ ai_gen_id }}__result" aria-live="polite">These inputs do not determine cylinder sizing. PSC must confirm the correct application; no variant will be selected automatically.</div>
+    </div>
+    <div class="psc-cylinder-guide-{{ ai_gen_id }}__reference">
+      <h3>Reference information</h3>
+      <table class="psc-cylinder-guide-{{ ai_gen_id }}__table">
+        <thead><tr><th scope="col">Bore</th><th scope="col">Stroke</th><th scope="col">Tire-size applicability</th><th scope="col">Kit contents</th><th scope="col">Supporting components</th></tr></thead>
+        <tbody>
+          {% if block.settings.ref_bore != blank or block.settings.ref_stroke != blank or block.settings.ref_tire != blank or block.settings.ref_kit != blank or block.settings.ref_support != blank %}
+            <tr>{% if block.settings.ref_bore != blank %}<td data-label="Bore">{{ block.settings.ref_bore | escape }}</td>{% endif %}{% if block.settings.ref_stroke != blank %}<td data-label="Stroke">{{ block.settings.ref_stroke | escape }}</td>{% endif %}{% if block.settings.ref_tire != blank %}<td data-label="Tire-size applicability">{{ block.settings.ref_tire | escape }}</td>{% endif %}{% if block.settings.ref_kit != blank %}<td data-label="Kit contents">{{ block.settings.ref_kit | escape }}</td>{% endif %}{% if block.settings.ref_support != blank %}<td data-label="Supporting components">{{ block.settings.ref_support | escape }}</td>{% endif %}</tr>
+          {% endif %}
+        </tbody>
+      </table>
+      {% if block.settings.component_notes != blank %}<p>{{ block.settings.component_notes | escape }}</p>{% endif %}
+      {% if block.settings.resource_one != blank or block.settings.resource_two != blank %}<div class="psc-cylinder-guide-{{ ai_gen_id }}__links">{% if block.settings.resource_one != blank %}<a href="{{ block.settings.resource_one }}">Verified installation resource</a>{% endif %}{% if block.settings.resource_two != blank %}<a href="{{ block.settings.resource_two }}">Additional technical resource</a>{% endif %}</div>{% endif %}
+    </div>
+    <p class="psc-cylinder-guide-{{ ai_gen_id }}__note">Final cylinder travel and system compatibility must be confirmed for your vehicle by PSC.</p>
+  </psc-cylinder-guide-{{ ai_gen_id }}>
+  <script>
+    (function() {
+      var tagName = 'psc-cylinder-guide-{{ ai_gen_id }}';
+      if (customElements.get(tagName)) return;
+      class PscCylinderGuide{{ ai_gen_id }} extends HTMLElement {
+        connectedCallback() {
+          this.addEventListener('change', this.showReminder.bind(this));
+          this.addEventListener('input', this.showReminder.bind(this));
+        }
+        showReminder() {
+          var result = this.querySelector('[aria-live="polite"]');
+          result.textContent = 'These inputs are for narrowing discussion only and do not confirm fitment. PSC must verify sizing and compatibility; use the product form separately to choose an available variant.';
+        }
+      }
+      customElements.define(tagName, PscCylinderGuide{{ ai_gen_id }});
+    })();
+  </script>
+{% endif %}
+
 {% schema %}
- {
-   "name": "AI_Block",
-   "tag": "shopify-ai-generated-block"
- }
+{
+  "name": "Cylinder selection guide",
+  "tag": null,
+  "settings": [
+    {"type": "range", "id": "desktop_width_percent", "label": "Desktop width", "min": 50, "max": 100, "step": 5, "unit": "%", "default": 100},
+    {"type": "text", "id": "heading", "label": "Heading", "default": "Cylinder selection guide"},
+    {"type": "richtext", "id": "intro", "label": "Intro text", "default": "<p>Use these inputs to organize your questions before confirming a cylinder with PSC. This guide does not select or recommend a variant.</p>"},
+    {"type": "header", "content": "Verified reference entries"},
+    {"type": "text", "id": "ref_bore", "label": "Bore entry"},
+    {"type": "text", "id": "ref_stroke", "label": "Stroke entry"},
+    {"type": "text", "id": "ref_tire", "label": "Tire-size applicability"},
+    {"type": "text", "id": "ref_kit", "label": "Kit contents"},
+    {"type": "text", "id": "ref_support", "label": "Supporting-component considerations"},
+    {"type": "textarea", "id": "component_notes", "label": "Pump, cooler, or steering-valve notes"},
+    {"type": "header", "content": "Verified resources"},
+    {"type": "url", "id": "resource_one", "label": "Installation resource link"},
+    {"type": "url", "id": "resource_two", "label": "Additional technical resource link"}
+  ],
+  "presets": [{"name": "Cylinder selection guide"}]
+}
 {% endschema %}
