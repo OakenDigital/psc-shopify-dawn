@@ -258,15 +258,6 @@
             "label": "Check Movement",
             "body": "<p>With vehicle lifted, cycle steering lock-to-lock. Confirm smooth travel and no binding</p>"
           }
-        },
-        "step_e66zbV": {
-          "type": "step",
-          "settings": {
-            "image_position": "split",
-            "header": "STEP",
-            "label": "Bleed the System",
-            "body": "<p>The final step is bleeding your steering system. Follow the bleeding procedure on the next two pages.</p><p><strong>IMPORTANT:&nbsp;</strong></p><p>Don’t rush this step. Bleeding the system is one of the most important parts of the installation. Take your time and follow the procedure as closely as possible to remove all air from the system and ensure proper steering performance.</p>"
-          }
         }
       },
       "block_order": [
@@ -295,8 +286,7 @@
         "step_cHqj7f",
         "step_byGprp",
         "step_rhGMA9",
-        "step_CeQMB4",
-        "step_e66zbV"
+        "step_CeQMB4"
       ],
       "name": "PSC Installation Guide",
       "settings": {
