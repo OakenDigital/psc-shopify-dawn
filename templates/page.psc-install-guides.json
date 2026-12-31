@@ -1031,7 +1031,7 @@
             "heading_five": "Download",
             "download_image": "shopify://shop_images/Download.png",
             "image_width": 40,
-            "row_order": "r15,r16,r17",
+            "row_order": "r15,r16,r17,r18,r19",
             "desktop_width_percent": 85,
             "body_font_size": 14,
             "cell_padding": 12,
